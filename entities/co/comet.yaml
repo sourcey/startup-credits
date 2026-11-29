@@ -14,10 +14,10 @@ entity:
       valid_from: 2026-11-29T04:32:10.000Z
   category: observability
 profile:
-  description: Comet is an MLOps and AI observability platform for tracking, comparing, and monitoring machine learning experiments and LLM applications.
+  description: Comet for Startups offers a free version of Comet Teams for early stage startups, with special startup pricing.
   links:
-    site: https://www.comet.com
-  summary: Comet provides experiment tracking and LLM observability tools for machine learning teams.
+    site: https://comet.ml
+  summary: Comet offers a free version of Comet Teams for startups that meet the program criteria.
 sources:
   - source_id: src_ebee5ec0b8e60b44908575ff73d51f02012d9c37c0c4d14fa0239ee5afc7f957
     url: https://info.comet.ml/startups/
