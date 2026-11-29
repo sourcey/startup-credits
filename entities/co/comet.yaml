@@ -1,0 +1,53 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01m8js6a5mw0c96wjz23fa52dq
+  slug: comet
+  slug_aliases:
+    - comet-ml
+  name: Comet
+  domains:
+    - value: comet.com
+      role: primary
+      valid_from: 2026-11-29T04:32:10.000Z
+  category: observability
+profile:
+  description: Comet is an MLOps and AI observability platform for tracking, comparing, and monitoring machine learning experiments and LLM applications.
+  links:
+    site: https://www.comet.com
+  summary: Comet provides experiment tracking and LLM observability tools for machine learning teams.
+sources:
+  - source_id: src_ebee5ec0b8e60b44908575ff73d51f02012d9c37c0c4d14fa0239ee5afc7f957
+    url: https://info.comet.ml/startups/
+programs: []
+offers:
+  - offer_id: off_01m8js6a5mgmjja9p3ynf53zgp
+    offer_slug: comet-for-startups
+    offer_slug_aliases: []
+    title: Comet for Startups
+    summary: Eligible early-stage startups can get a free version of Comet Teams.
+    lifecycle:
+      status: active
+      effective_from: 2026-11-29T04:32:10.000Z
+    economics:
+      consideration:
+        kind: none
+      benefits:
+        - benefit_id: ben_primary
+          description: Free version of Comet Teams
+          kind: other
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: cri_requirement_01
+        statement: Must be a Seed-stage or Series-A funded startup with less than $10M in funding, founded less than 2 years ago, and with less than 100 employees.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01m8js6a5mw0c96wjz23fa52dq
+      access_operator_entity_id: ent_01m8js6a5mw0c96wjz23fa52dq
+    access:
+      availability: public
+      method: form
+      url: https://info.comet.ml/startups/
+      instructions: Sign up via the Apply for the Program form on the Comet for Startups page to see if you qualify.
+    source_ids:
+      - src_ebee5ec0b8e60b44908575ff73d51f02012d9c37c0c4d14fa0239ee5afc7f957
