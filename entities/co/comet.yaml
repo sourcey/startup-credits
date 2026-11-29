@@ -10,7 +10,7 @@ entity:
       role: primary
       valid_from: 2026-11-29T04:32:10.000Z
     - value: comet.ml
-      role: secondary
+      role: alias
       valid_from: 2026-11-29T04:32:10.000Z
   category: observability
 profile:
