@@ -16,7 +16,7 @@ entity:
 profile:
   description: Comet for Startups offers a free version of Comet Teams for early stage startups, with special startup pricing.
   links:
-    site: https://www.comet.com
+    site: https://comet.com
   summary: Comet offers a free version of Comet Teams for startups that meet the program criteria.
 sources:
   - source_id: src_ebee5ec0b8e60b44908575ff73d51f02012d9c37c0c4d14fa0239ee5afc7f957
