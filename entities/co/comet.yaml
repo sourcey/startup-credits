@@ -9,6 +9,9 @@ entity:
     - value: comet.com
       role: primary
       valid_from: 2026-11-29T04:32:10.000Z
+    - value: comet.ml
+      role: secondary
+      valid_from: 2026-11-29T04:32:10.000Z
   category: observability
 profile:
   description: Comet is an MLOps and AI observability platform for tracking, comparing, and monitoring machine learning experiments and LLM applications.
@@ -18,6 +21,8 @@ profile:
 sources:
   - source_id: src_ebee5ec0b8e60b44908575ff73d51f02012d9c37c0c4d14fa0239ee5afc7f957
     url: https://info.comet.ml/startups/
+  - source_id: src_ac28bd53d910e63f9e190ac101785091cf1f3cc32b0d65cd2c6d7a2eb1cd27bb
+    url: https://www.comet.com/startups
 programs: []
 offers:
   - offer_id: off_01m8js6a5mgmjja9p3ynf53zgp
@@ -51,3 +56,4 @@ offers:
       instructions: Sign up via the Apply for the Program form on the Comet for Startups page to see if you qualify.
     source_ids:
       - src_ebee5ec0b8e60b44908575ff73d51f02012d9c37c0c4d14fa0239ee5afc7f957
+      - src_ac28bd53d910e63f9e190ac101785091cf1f3cc32b0d65cd2c6d7a2eb1cd27bb
