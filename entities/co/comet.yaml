@@ -23,6 +23,8 @@ sources:
     url: https://info.comet.ml/startups/
   - source_id: src_ac28bd53d910e63f9e190ac101785091cf1f3cc32b0d65cd2c6d7a2eb1cd27bb
     url: https://www.comet.com/startups
+  - source_id: src_84531d9336484ced0e66294c455d673eaff2ad2a5e25f306fb1e21520c8564ce
+    url: https://www.comet.com
 programs: []
 offers:
   - offer_id: off_01m8js6a5mgmjja9p3ynf53zgp
@@ -57,3 +59,4 @@ offers:
     source_ids:
       - src_ebee5ec0b8e60b44908575ff73d51f02012d9c37c0c4d14fa0239ee5afc7f957
       - src_ac28bd53d910e63f9e190ac101785091cf1f3cc32b0d65cd2c6d7a2eb1cd27bb
+      - src_84531d9336484ced0e66294c455d673eaff2ad2a5e25f306fb1e21520c8564ce
