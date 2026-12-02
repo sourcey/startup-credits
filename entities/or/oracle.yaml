@@ -55,7 +55,7 @@ offers:
         criterion_id: cri_01
         kind: manual
         reason: vendor-discretion
-        statement: Oracle selects participants at its sole discretion, subject to availability. Applicants must be legally registered technology companies developing digital products/platforms with scalable OCI potential, intending eligible OCI workloads, applying via the official programme form. Public entities are not eligible; existing OCI customers qualify only with an Oracle-accepted substantial business case for growth. Offered only to business entities in Oracle-designated countries or territories.
+        statement: Oracle selects participants at its sole discretion. Applicants must be legally registered technology companies developing digital products/platforms for scalable OCI use, intending eligible OCI workloads, and applying via the official form. Public entities and applicants with regulatory, financial-crime, sanctions, or reputational risks are not eligible. Existing OCI customers need an Oracle-accepted substantial growth business case. Only for business entities in Oracle-designated countries.
     roles:
       terms_authority_entity_id: ent_01m8ejbxvpj7mctxm18fmzmdpa
       access_operator_entity_id: ent_01m8ejbxvpj7mctxm18fmzmdpa
