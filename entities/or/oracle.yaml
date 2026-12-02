@@ -55,7 +55,7 @@ offers:
         criterion_id: cri_01
         kind: manual
         reason: vendor-discretion
-        statement: Oracle selects participants at its sole discretion. The programme is for startups with a proprietary technology product validated with customers or pilots, building software, data, cloud-native or AI products with a defined Oracle Cloud Infrastructure workload. Public entities are not eligible, and existing Oracle Cloud Infrastructure customers are eligible only with a substantial growth business case.
+        statement: Oracle selects participants at its sole discretion and subject to programme availability. Applicants must be legally registered technology companies that develop digital products or platforms with the potential for scalable use of OCI, intend to deploy eligible workloads on OCI, apply through the official programme form, and provide complete and accurate information; public entities are not eligible, and existing OCI customers are eligible only where Oracle accepts a substantial business case for growth. The programme is offered only to business entities in countries or territories designated by Oracle.
     roles:
       terms_authority_entity_id: ent_01m8ejbxvpj7mctxm18fmzmdpa
       access_operator_entity_id: ent_01m8ejbxvpj7mctxm18fmzmdpa
