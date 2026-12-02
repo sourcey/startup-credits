@@ -30,18 +30,19 @@ offers:
     program_id: prg_01kyy6rm117jea467a1whsbhvf
     offer_slug: whimsical-startup-program-revenue-under-1m
     offer_slug_aliases: []
-    title: Whimsical Startup Program (Revenue under $1M)
-    summary: Eligible startups backed by a Whimsical partner with under $1M in revenue receive 6 months of Whimsical Pro for free.
+    title: Whimsical Startup Program
+    summary: Eligible startups backed by a Whimsical partner receive 3-6 months of Whimsical Pro for free.
     lifecycle:
       status: active
       effective_from: 2026-08-01T07:46:37.843Z
     economics:
       benefits:
         - benefit_id: ben_01
-          description: 6 months of Whimsical Pro for free
+          description: 3-6 months of Whimsical Pro for free
           duration:
-            kind: exact
-            value: P6M
+            kind: range
+            minimum: P3M
+            maximum: P6M
           kind: free-service
           service: Whimsical Pro
       consideration:
@@ -74,14 +75,6 @@ offers:
             value:
               type: number
               value: 50
-          - criterion_id: cri_04
-            fact: company.annual_revenue_usd
-            kind: predicate
-            operator: lt
-            statement: Revenue under $1M
-            value:
-              type: number
-              value: 1000000
     roles:
       terms_authority_entity_id: ent_01kyy6rm11yjpn8mjszdjk8q8w
       access_operator_entity_id: ent_01kyy6rm11yjpn8mjszdjk8q8w
