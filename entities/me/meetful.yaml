@@ -1,0 +1,61 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01m8tmm0931rpvdgderqsxft5m
+  slug: meetful
+  slug_aliases: []
+  name: Meetful
+  domains:
+    - value: meetful.com
+      role: primary
+      valid_from: 2026-12-02T05:46:12.000Z
+  category: communication
+profile:
+  summary: Meetful offers bot-free HD video meetings with speaker-verified transcripts, verbatim-quoted recaps, unlimited Zoom, Google Meet, and Teams notetaker, cross-meeting AI search, and native MCP for AI agents.
+  description: Bot-free HD video meetings with speaker-verified transcripts, verbatim-quoted recaps, unlimited Zoom/Meet/Teams notetaker, cross-meeting AI search, and native MCP.
+  links:
+    site: https://meetful.com
+sources:
+  - source_id: src_b4ca906542a18085c72ba873dbe806f28aade795a8090bab1208a906698433dd
+    url: https://meetful.com/
+  - source_id: src_1daa18faade40c0004d844a92560202d71e2b46b0785c7e82e2165d6e42bdc17
+    url: https://meetful.com/perks
+programs:
+  - program_id: prg_01m8tmm093yrtkb9xqsby9k9m0
+    program_slug: meetful-startup-perks
+    program_slug_aliases: []
+    title: Meetful Startup Perks
+    summary: Meetful offers 1 month of Meetful Premium free ($10 value) with no credit card required, and 3 months free for funded companies and private founder perk lists.
+    source_ids:
+      - src_1daa18faade40c0004d844a92560202d71e2b46b0785c7e82e2165d6e42bdc17
+offers:
+  - offer_id: off_01m8tmm093ry0e71xr448rb84h
+    program_id: prg_01m8tmm093yrtkb9xqsby9k9m0
+    offer_slug: meetful-1-month-free-premium
+    offer_slug_aliases: []
+    title: 1 month of Meetful Premium free
+    summary: Public perk offer providing 1 month of Meetful Premium ($10 value) free with no credit card required, nothing auto-renews, and instant 1-click claim.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-02T05:46:12.000Z
+    economics:
+      consideration:
+        kind: none
+      benefits:
+        - benefit_id: ben_1mo_premium
+          description: 1 month of Meetful Premium free ($10 value), including 1,000 minutes of HD video kept, unlimited Zoom, Google Meet, and Teams notetaker, cross-meeting AI search, and native MCP for AI agents.
+          kind: other
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: cri_public_perk
+        statement: Open public perk offer with zero credit card required.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01m8tmm0931rpvdgderqsxft5m
+      access_operator_entity_id: ent_01m8tmm0931rpvdgderqsxft5m
+    access:
+      availability: public
+      method: automatic
+      url: https://meetful.com/gift/MeetfulPerk1MoPremium001
+    source_ids:
+      - src_1daa18faade40c0004d844a92560202d71e2b46b0785c7e82e2165d6e42bdc17
