@@ -15,4 +15,4 @@ concurrency:
 
 jobs:
   validate:
-    uses: sourcey/catalog-verifier/.github/workflows/validate.yml@5851db38bb42fd32ff82c6e65cdd13564a56b584
+    uses: sourcey/catalog-verifier/.github/workflows/validate.yml@5541fa8d6abb7d432f003059289a8c74ff5771b0
