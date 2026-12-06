@@ -10,9 +10,10 @@ entity:
       valid_from: 2026-07-27T07:35:53.395Z
   category: marketing
 profile:
-  description: Customer.io is an automated customer messaging and engagement platform that helps businesses send targeted email, SMS, push notifications, and in-app messages.
+  description: Customer.io is a customer engagement platform that allows businesses to send emails, SMS, and push notifications.
   links:
     site: https://customer.io
+  summary: Customer.io is a customer engagement platform.
 sources:
   - source_id: src_2f3d9219a6a7a68f83a8beb2a36a48e3e6a30fa189e4019edbdc56695c8e418d
     url: https://customer.io/solutions/startups
