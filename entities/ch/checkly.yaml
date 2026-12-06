@@ -10,9 +10,10 @@ entity:
       valid_from: 2026-08-01T06:47:55.295Z
   category: observability
 profile:
-  description: Synthetic monitoring, uptime monitoring, and alerting for APIs, websites, and applications, defined and deployed as monitoring-as-code.
+  description: Checkly is a synthetic monitoring and continuous testing platform for developer-owned reliability.
   links:
     site: https://www.checklyhq.com
+  summary: Checkly provides a synthetic monitoring and continuous testing platform.
 sources:
   - source_id: src_8d51763913c4bee6156f8e1c68c2540161d4d727b0d81d4da91c33ff729b4d12
     url: https://www.checklyhq.com/pricing
