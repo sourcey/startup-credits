@@ -54,7 +54,7 @@ offers:
               minor_units: 0
             kind: at-least
         - benefit_id: ben_05
-          description: Exposure to investors in NVIDIA's VC network through Inception Capital Connect for eligible startups
+          description: Connection with a global ecosystem of top-tier VC firms through the NVIDIA Inception VC Alliance for eligible startups
           kind: other
       consideration:
         kind: none
