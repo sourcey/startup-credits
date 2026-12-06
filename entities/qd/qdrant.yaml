@@ -45,6 +45,10 @@ offers:
             criterion_id: cri_new_user
             statement: New user of Qdrant Cloud or account created within the last 30 days.
             reason: not-machine-evaluable
+          - kind: manual
+            criterion_id: cri_apply_form
+            statement: Apply via the website form. Do not email submissions.
+            reason: not-machine-evaluable
           - kind: predicate
             criterion_id: cri_stage
             statement: Pre-seed, Seed, or Series A startups
