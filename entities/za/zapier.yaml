@@ -10,9 +10,10 @@ entity:
       valid_from: 2026-08-01T13:50:00.000Z
   category: no-code
 profile:
-  description: Build and scale AI workflows and agents across 9,000+ apps with Zapier—the most connected AI orchestration platform. Trusted by 3 million+ businesses.
+  description: Zapier is an AI orchestration platform that builds and scales AI workflows and agents across 10,000+ apps.
   links:
     site: https://zapier.com
+  summary: Zapier is an AI orchestration platform.
 sources:
   - source_id: src_1ac2e617ebbc05ad032583bbb8dde7022d9ed6ecf594c0493ae4edb3996dd4d6
     url: https://zapier.com/
