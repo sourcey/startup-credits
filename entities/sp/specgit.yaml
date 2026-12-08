@@ -27,16 +27,16 @@ programs:
     program_slug: specgit-for-startups
     program_slug_aliases: []
     title: specgit for startups
-    summary: Qualifying startups under 5 years old with under $5M raised get specgit Pro free in Year 1 and 50% off in Year 2, up to 100 seats through partners or up to 50 seats direct.
+    summary: Qualifying startups under 5 years old with under $5M raised get specgit Pro free in Year 1 and 50% off in Year 2, up to 100 seats via partners or up to 50 seats direct.
     source_ids:
       - src_42a36a13ba95c62a216445a83458b2c9064c247495b4888df06619aca8612105
 offers:
   - offer_id: off_01m9b8h4je64djq3fzw23tmmbr
     program_id: prg_01m9b8h4je1ndwkehz222dpv9f
-    offer_slug: specgit-for-startups-partner
+    offer_slug: specgit-for-startups
     offer_slug_aliases: []
-    title: specgit for startups (Partner track)
-    summary: Startups referred by an approved accelerator, bank, or investor get 100% off specgit Pro in Year 1 and 50% off in Year 2 for up to 100 editor seats (up to $14,400 over 24 months).
+    title: specgit for startups
+    summary: Qualifying startups get 100% off specgit Pro in Year 1 and 50% off in Year 2: up to 100 seats ($14,400 value) via approved partners or up to 50 seats ($7,200 value) direct with no investor required.
     lifecycle:
       status: active
       effective_from: 2026-12-08T00:00:00.000Z
@@ -45,85 +45,14 @@ offers:
         kind: none
       benefits:
         - benefit_id: ben_01
-          description: 100% off specgit Pro ($0 per seat per month) in Year 1 for up to 100 editor seats.
+          description: 100% off specgit Pro ($0 per editor seat per month) in Year 1 for up to 100 seats via approved partners or up to 50 seats direct.
           kind: free-service
-          service: specgit Pro (up to 100 editor seats)
+          service: specgit Pro (up to 100 seats via partners or up to 50 seats direct)
           duration:
             kind: exact
             value: P12M
         - benefit_id: ben_02
-          description: 50% off specgit Pro ($4 per seat per month instead of $8) in Year 2 for up to 100 editor seats.
-          kind: discount
-          percentage:
-            kind: exact
-            basis_points: 5000
-          duration:
-            kind: exact
-            value: P12M
-    eligibility:
-      rule:
-        kind: all
-        rules:
-          - criterion_id: cri_01
-            fact: company.is_current_customer
-            kind: predicate
-            operator: eq
-            statement: Must be a new paying specgit organization.
-            value:
-              type: boolean
-              value: false
-          - criterion_id: cri_02
-            fact: company.age_months
-            kind: predicate
-            operator: lt
-            statement: Company must be less than 5 years old.
-            value:
-              type: number
-              value: 60
-          - criterion_id: cri_03
-            fact: company.funding_raised_usd
-            kind: predicate
-            operator: lt
-            statement: Company must have raised less than $5M in total funding.
-            value:
-              type: number
-              value: 5000000
-          - criterion_id: cri_04
-            kind: manual
-            reason: external-verification
-            statement: Referred by an approved accelerator, startup bank, or investor, with an active GitHub organization and company work email.
-    roles:
-      terms_authority_entity_id: ent_01m9b8h4je08w4e7y98v1nr22q
-      access_operator_entity_id: ent_01m9b8h4je08w4e7y98v1nr22q
-    access:
-      availability: public
-      method: form
-      url: https://specgit.com/startups
-    source_ids:
-      - src_42a36a13ba95c62a216445a83458b2c9064c247495b4888df06619aca8612105
-      - src_d42ea182b3f97867b465c8ddcc2d2c431251a1281bc95f60cba869bbd5967b51
-  - offer_id: off_01m9b8h4jeb5zbj78vmyah12sw
-    program_id: prg_01m9b8h4je1ndwkehz222dpv9f
-    offer_slug: specgit-for-startups-direct
-    offer_slug_aliases: []
-    title: specgit for startups (Direct track)
-    summary: Qualifying startups with no investor required get 100% off specgit Pro in Year 1 and 50% off in Year 2 for up to 50 editor seats (up to $7,200 over 24 months).
-    lifecycle:
-      status: active
-      effective_from: 2026-12-08T00:00:00.000Z
-    economics:
-      consideration:
-        kind: none
-      benefits:
-        - benefit_id: ben_01
-          description: 100% off specgit Pro ($0 per seat per month) in Year 1 for up to 50 editor seats.
-          kind: free-service
-          service: specgit Pro (up to 50 editor seats)
-          duration:
-            kind: exact
-            value: P12M
-        - benefit_id: ben_02
-          description: 50% off specgit Pro ($4 per seat per month instead of $8) in Year 2 for up to 50 editor seats.
+          description: 50% off specgit Pro ($4 per editor seat per month instead of $8) in Year 2 for up to 100 seats via approved partners or up to 50 seats direct.
           kind: discount
           percentage:
             kind: exact
@@ -162,7 +91,7 @@ offers:
           - criterion_id: cri_04
             kind: manual
             reason: not-machine-evaluable
-            statement: Software or product startup with an active GitHub organization and company work email; no investor required.
+            statement: Software or product startup with an active GitHub organization and company work email; Partner track (up to 100 seats) requires an approved accelerator, bank, or investor referral, while Direct track (up to 50 seats) requires no investor.
     roles:
       terms_authority_entity_id: ent_01m9b8h4je08w4e7y98v1nr22q
       access_operator_entity_id: ent_01m9b8h4je08w4e7y98v1nr22q
