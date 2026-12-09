@@ -46,7 +46,8 @@ offers:
           description: Named account manager
           kind: other
       consideration:
-        kind: none
+        kind: variable
+        description: The startup pays the remaining cost of the discounted plans.
     eligibility:
       rule:
         kind: all
