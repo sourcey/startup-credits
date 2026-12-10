@@ -1,0 +1,49 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+authority_intent: entity
+entity:
+  entity_id: ent_01m9ey3yd1mw14fs6fkdfs76j4
+  slug: smsboosting
+  slug_aliases: []
+  name: SMSBoosting
+  domains:
+    - value: smsboosting.com
+      role: primary
+  category: communication
+profile:
+  summary: SMSBoosting is an international SMS API for transactional messages, OTP verification and notifications across 220+ countries, with REST and MCP/AI-agent integration.
+  description: SMSBoosting provides an international SMS API for transactional messaging, OTP verification and notifications across more than 220 countries, accessible through REST and MCP for AI agents.
+  links:
+    site: https://smsboosting.com
+sources:
+  - source_id: src_b56588d0f7d881ddf980c1a5cfad102127af14e5b0787d2367cd8325430f69bc
+    url: https://smsboosting.com/pricing/
+programs: []
+offers:
+  - offer_id: off_01m9ey3yd31wqy0fc0nam2fkf0
+    offer_slug: free-trial-50-credits
+    offer_slug_aliases: []
+    title: Free Trial - 50 credits
+    summary: Sign up for a free trial with 50 trial credits, no credit card required, valid for 30 days, for API testing and workflow validation.
+    lifecycle:
+      status: active
+    economics:
+      benefits:
+        - benefit_id: ben_01
+          description: 50 trial credits on signup, no credit card required, valid 30 days
+          kind: other
+      consideration:
+        kind: none
+    eligibility:
+      rule:
+        criterion_id: cri_01
+        kind: constant
+        statement: Available to all new signups; no subscription and no credit card required.
+        value: true
+    roles:
+      terms_authority_entity_id: ent_01m9ey3yd1mw14fs6fkdfs76j4
+    access:
+      availability: public
+      method: link
+      url: https://login.smsboosting.com/
+    source_ids:
+      - src_b56588d0f7d881ddf980c1a5cfad102127af14e5b0787d2367cd8325430f69bc
