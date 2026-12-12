@@ -10,8 +10,8 @@ entity:
       valid_from: 2026-09-04T23:24:19.000Z
   category: devtools-other
 profile:
-  summary: SimpleLocalize is a software localization platform with a web-based translation editor, auto-translation, translation hosting, and a CLI.
-  description: SimpleLocalize is a localization platform that provides a web-based translation editor, auto-translation, QA checks, translation hosting, an API, and a CLI.
+  summary: SimpleLocalize is a translation management platform for software teams.
+  description: SimpleLocalize is a translation management platform for software teams that provides AI translation, QA checks, translation hosting, a CLI, and a REST API.
   links:
     site: https://simplelocalize.io
 sources:
