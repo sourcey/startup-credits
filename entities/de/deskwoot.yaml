@@ -10,7 +10,7 @@ entity:
       valid_from: 2026-08-05T12:07:34.000Z
   category: support
 profile:
-  description: Deskwoot is a customer support software that provides an AI agent, an AI copilot, a multichannel inbox, a help center, and automation rules.
+  description: Deskwoot is a customer support software that provides an AI agent, an AI copilot, a multichannel inbox, a help center, tickets, and trackers.
   links:
     site: https://deskwoot.com
   summary: Deskwoot is a customer support software.
