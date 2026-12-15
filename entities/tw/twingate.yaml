@@ -10,9 +10,10 @@ entity:
       valid_from: 2026-08-06T17:45:40.000Z
   category: auth-security
 profile:
-  description: Twingate provides zero-trust network access, replacing corporate VPNs with identity-based connectivity to private applications and resources.
+  description: Twingate is a Zero Trust Network Access platform that replaces legacy VPNs with resource-level, identity-based access.
   links:
     site: https://www.twingate.com
+  summary: Twingate is a Zero Trust Network Access platform.
 sources:
   - source_id: src_d266045b964db3abf81ddcd30f35a3515eb7c11d521e2c91b7aebc5ff1862a56
     url: https://www.twingate.com/startup-program
