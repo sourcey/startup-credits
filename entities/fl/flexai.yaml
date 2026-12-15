@@ -10,9 +10,10 @@ entity:
       valid_from: 2026-08-12T15:20:38.000Z
   category: ai-ml
 profile:
-  description: FlexAI provides infrastructure for AI inference, fine-tuning, training, dedicated endpoints, agent workloads, and private AI clouds.
+  description: FlexAI provides OpenAI-compatible inference with Token Factory credit and discounts for AI-native startups, scaling into dedicated GPUs on one account.
   links:
     site: https://flex.ai
+  summary: FlexAI provides OpenAI-compatible inference with Token Factory credit and discounts for AI-native startups, scaling into dedicated GPUs on one account.
 sources:
   - source_id: src_0182ecd01a5f3699a1be67b9c51b678955baffb058d82262f8c22a3949b7488d
     url: https://www.flex.ai/startups
@@ -113,8 +114,8 @@ offers:
     access:
       availability: public
       instructions: Book an intro call from the Startup Program page; FlexAI says applications are reviewed within 10 business days.
-      method: form
-      url: https://www.flex.ai/startups
+      method: contact
+      url: https://flex.ai/startups
     terms_url: https://www.flex.ai/startups
     source_ids:
       - src_0182ecd01a5f3699a1be67b9c51b678955baffb058d82262f8c22a3949b7488d
