@@ -22,7 +22,7 @@ programs:
     program_slug: solvimon-y-combinator-offer
     program_slug_aliases: []
     title: Solvimon x Y Combinator
-    summary: YC founders get free billing infrastructure until USD 3 million in billed revenue, then 0.4% of billed revenue afterwards, exclusive to Y Combinator portfolio companies.
+    summary: Y Combinator founders get free billing infrastructure until USD 1 million in revenue, with the first USD 3 million in billed revenue free and 0.4% of billed revenue afterwards.
     source_ids:
       - src_127435e09751ad985a70f98b77b6108849ec93c835fa599c6312c1b5e339a403
 offers:
