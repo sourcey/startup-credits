@@ -22,24 +22,23 @@ offers:
   - offer_id: off_01m1rr3w4j16e2n4sgwhey49y2
     offer_slug: startup-account-credit
     offer_slug_aliases: []
-    title: EUR 60 startup account credit
-    summary: Unfunded startups up to 3 years old with no more than EUR 100,000 ARR can get EUR 60 in Lettermint account credit, enough for 6 months of Starter, valid for 12 months after activation.
+    title: Startup discount
+    summary: Unfunded startups up to 3 years old with no more than EUR 100,000 ARR can get 6 months of Lettermint for free on the Starter, Growth or Pro plan with 10,000 emails a month.
     lifecycle:
       status: active
       effective_from: 2026-09-05T00:00:00.000Z
     economics:
       benefits:
         - benefit_id: ben_01
-          kind: credit
-          description: EUR 60 in credit on the Lettermint account, enough to use the Starter subscription free for 6 months or usable on other subscriptions; valid for 12 months after activation
-          value:
-            kind: exact
-            amount:
-              currency: EUR
-              minor_units: 6000
+          kind: discount
+          description: Free use of Lettermint for six months on the Starter, Growth or Pro plan with 10,000 emails a month
           duration:
             kind: exact
-            value: P12M
+            value: P6M
+          percentage:
+            kind: exact
+            basis_points: 10000
+          applies_to: Starter, Growth or Pro plan with 10,000 emails a month
       consideration:
         kind: none
     eligibility:
