@@ -11,7 +11,7 @@ entity:
   category: apis-integration
 profile:
   summary: Merge provides one API to ship customer-facing integrations across hundreds of apps, pre-built tools for AI agents, and a gateway that routes every LLM through one API.
-  description: Merge is a unified API platform that lets software companies ship customer-facing integrations across HR, accounting, CRM, ticketing, and file storage systems through one API.
+  description: Merge lets companies ship customer-facing integrations across hundreds of apps through one API.
   links:
     site: https://www.merge.dev
 sources:
@@ -29,7 +29,8 @@ offers:
       effective_from: 2026-09-04T10:19:29.478Z
     economics:
       consideration:
-        kind: none
+        kind: variable
+        description: The offer includes a discount.
       benefits:
         - benefit_id: ben_gateway_credits
           description: $2000 in credits for Merge Gateway
