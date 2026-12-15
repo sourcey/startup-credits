@@ -38,7 +38,8 @@ offers:
       effective_from: 2026-08-08T00:00:00Z
     economics:
       consideration:
-        kind: none
+        kind: variable
+        description: Startups with a website must add a sponsored link acknowledging the grant.
       benefits:
         - benefit_id: ben_primary
           description: A grant of 15,000,000 tokens for web tools and API endpoints that run on self-hosted models, API keys at the Pro request tier, and priority email support.
