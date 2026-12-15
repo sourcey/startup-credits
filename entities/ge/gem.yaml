@@ -29,7 +29,7 @@ offers:
     economics:
       benefits:
         - benefit_id: ben_01
-          description: Gem free for your first six months
+          description: Gem free for six months
           duration:
             kind: exact
             value: P6M
