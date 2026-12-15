@@ -10,9 +10,10 @@ entity:
       valid_from: 2026-08-01T11:46:59.310Z
   category: ai-ml
 profile:
-  description: Speechmatics provides speech technology and Voice AI for enterprises, offering Speech-to-Text, Text-to-Speech, and Voice Agent solutions.
+  description: Speechmatics is a speech-to-text technology company that develops automatic speech recognition software to convert audio and video files into text.
   links:
     site: https://www.speechmatics.com
+  summary: Speechmatics is a speech-to-text technology company that develops automatic speech recognition software.
 sources:
   - source_id: src_41fa42e7769d0bbd5c71ab3e752ce7062e72173848c71152f31ed6182a56d84e
     url: https://www.speechmatics.com/startup-program
@@ -71,7 +72,7 @@ offers:
           - kind: not
             rule:
               criterion_id: cri_03
-              fact: company.is_current_paid_enterprise_customer
+              fact: company.is_current_customer
               kind: predicate
               operator: eq
               statement: Company is currently on a paid Speechmatics enterprise plan.
@@ -86,6 +87,10 @@ offers:
             kind: manual
             reason: external-verification
             statement: Company completes a 30-minute call with the Speechmatics team to discuss use case and mission prior to approval.
+          - kind: manual
+            criterion_id: cri_06
+            statement: Applicant must not use a free email address.
+            reason: external-verification
     roles:
       terms_authority_entity_id: ent_01kyyjpn045qy3g8mdxf4x2f4f
       access_operator_entity_id: ent_01kyyjpn045qy3g8mdxf4x2f4f
