@@ -28,18 +28,23 @@ offers:
       effective_from: 2026-07-27T07:36:11.644Z
     economics:
       consideration:
-        kind: unknown
-        description: The source record did not establish separate consideration.
+        kind: none
       benefits:
         - benefit_id: ben_primary
           description: Up to $100,000 in credits
           kind: other
     eligibility:
       rule:
-        kind: manual
-        criterion_id: cri_requirement_01
-        statement: Applicants must be an early-stage startup or AI builder, in production or looking to launch within 6 months, and committed to actively building and engaging with the community.
-        reason: not-machine-evaluable
+        kind: all
+        rules:
+          - kind: manual
+            criterion_id: cri_requirement_01
+            statement: Applicants must be an AI builder or early-stage startup, in production or looking to launch in the next 6 months, and committed to actively building and engaging with the community.
+            reason: not-machine-evaluable
+          - kind: manual
+            criterion_id: cri_requirement_02
+            statement: Startups must be building their own voice AI products, not agencies or consultants building on behalf of clients.
+            reason: not-machine-evaluable
     roles:
       terms_authority_entity_id: ent_01kyh8fpe2t8aqhw4meresxqvf
       access_operator_entity_id: ent_01kyh8fpe2t8aqhw4meresxqvf
