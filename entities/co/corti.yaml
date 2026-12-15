@@ -61,25 +61,17 @@ offers:
         kind: all
         rules:
           - criterion_id: cri_01
-            fact: company.stage
-            kind: predicate
-            operator: in
-            statement: Early-stage companies from pre-seed through Series B may apply.
-            value:
-              type: string-set
-              values:
-                - pre-seed
-                - seed
-                - Series A
-                - Series B
+            kind: manual
+            statement: Early-stage companies, pre-seed through Series B.
+            reason: not-machine-evaluable
           - criterion_id: cri_02
             kind: manual
-            reason: vendor-discretion
-            statement: Applicant should be building in healthcare, clinical workflows, or adjacent life sciences.
+            reason: not-machine-evaluable
+            statement: Applicant must be building AI for critical industries.
           - criterion_id: cri_03
             kind: manual
-            reason: vendor-discretion
-            statement: Applicant should have a clear product thesis, a working prototype or MVP, and a use case heading toward a commercial product.
+            reason: not-machine-evaluable
+            statement: Applicant must have a clear product thesis, a working prototype or MVP, and a path to commercialization.
     roles:
       terms_authority_entity_id: ent_01kzc0pc43p0pmth3w9nzxbbn7
       access_operator_entity_id: ent_01kzc0pc43p0pmth3w9nzxbbn7
