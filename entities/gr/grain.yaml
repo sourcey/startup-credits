@@ -22,8 +22,7 @@ programs:
     program_slug: grain-for-startups
     program_slug_aliases: []
     title: Grain for Startups
-    summary: Grain offers eligible startups 50% off Starter or Business plans for six months for the
-      whole team.
+    summary: Grain offers eligible startups 50% off a Business plan for six months for the whole team.
     source_ids:
       - src_88694639531c1560c2e7483c5178311a2d965639e84284e3029280cf59c2cbfb
 offers:
@@ -32,15 +31,15 @@ offers:
     offer_slug: grain-for-startups-50-off-six-months
     offer_slug_aliases: []
     title: Grain for Startups 50% Off for 6 Months
-    summary: Eligible startups receive 50% off a Starter or Business plan for six months for the whole team.
+    summary: Eligible startups receive 50% off a Business plan for six months for the whole team.
     lifecycle:
       status: active
       effective_from: 2026-08-14T18:20:00.000Z
     economics:
       benefits:
-        - applies_to: Grain Starter or Business plan
+        - applies_to: Business plan
           benefit_id: ben_01
-          description: 50% off Starter or Business for six months for the whole team
+          description: 50% off a Business plan for six months
           duration:
             kind: exact
             value: P6M
