@@ -10,9 +10,10 @@ entity:
       valid_from: 2026-08-03T01:53:44Z
   category: devtools-other
 profile:
-  description: Kiro is an AI development environment for turning product requirements into specifications, code, tests, documentation, and reviews.
+  description: Kiro is an agentic engineering system for shipping quality software.
   links:
     site: https://kiro.dev
+  summary: Kiro is an agentic engineering system for shipping quality software.
 sources:
   - source_id: src_8aa167718dee1636140b1f287fb84da903c647b42395e283910bc47663cebc73
     url: https://kiro.dev/startups/
@@ -23,7 +24,7 @@ programs:
     program_slug: kiro-startup-credits
     program_slug_aliases: []
     title: Kiro Startup Credits Program
-    summary: Kiro offers qualifying venture-backed startups from early stage through Series A up to one year of Kiro Pro+ at no cost.
+    summary: Kiro offers early stage to Series A startups up to one year of free Kiro Pro+ credits.
     source_ids:
       - src_8aa167718dee1636140b1f287fb84da903c647b42395e283910bc47663cebc73
       - src_fb2aadf381cd6ffded4978636e7d798c1f3872b1c7063215279ec66ccd9d5cc4
@@ -53,36 +54,36 @@ offers:
         kind: all
         rules:
           - criterion_id: cri_01
-            fact: company.stage
-            kind: predicate
-            operator: in
-            statement: Company is an early-stage through Series A startup
-            value:
-              type: string-set
-              values:
-                - early-stage
-                - pre-seed
-                - seed
-                - series-a
+            kind: manual
+            statement: Applicant is an early stage to Series A startup
+            reason: external-verification
           - criterion_id: cri_02
             kind: manual
-            statement: Applicant is a venture-backed startup
+            statement: Applicant has an official business email address that matches the startup's domain
             reason: external-verification
           - criterion_id: cri_03
             kind: manual
-            statement: Applicant has a valid AWS Account ID and uses an official business email matching both the startup domain and the AWS primary development account
+            statement: Applicant has an AWS Account ID which uses a matching email address
             reason: external-verification
           - criterion_id: cri_04
             kind: manual
-            statement: Applicant does not currently participate in AWS Activate
+            statement: Applicant has not joined AWS Activate
             reason: external-verification
           - criterion_id: cri_05
             kind: manual
-            statement: Applicant is at least 18 years old and resides in a supported country; the terms exclude Argentina, Belarus, Brazil, China/GCR, Cuba, France, Germany, Iran, Italy, Mexico, North Korea, Poland, Russia, Spain, Syria, Crimea, DNR, LNR, and the United Arab Emirates
+            statement: Applicant is 18 years and older
             reason: external-verification
           - criterion_id: cri_06
             kind: manual
-            statement: Application is submitted during the April 7 through December 31, 2026 promotion period and is approved by Kiro
+            statement: Applicant does not live in Argentina, Belarus, Brazil, China/GCR, Cuba, France, Germany, Iran, Italy, Mexico, North Korea, Poland, Russia, Spain, Syria, the region of Crimea, the so-called Donetsk People's Republic region (DNR), the so-called Luhansk People's Republic region (LNR), and the United Arab Emirates
+            reason: external-verification
+          - kind: manual
+            criterion_id: cri_07
+            statement: Application is submitted from April 7, 2026 to December 31, 2026
+            reason: external-verification
+          - kind: manual
+            criterion_id: cri_08
+            statement: Application is approved by Kiro
             reason: vendor-discretion
     roles:
       terms_authority_entity_id: ent_01kz2n7d079wb6ffkxswdm8hc7
