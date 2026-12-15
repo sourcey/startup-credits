@@ -10,8 +10,8 @@ entity:
       valid_from: 2026-08-27T00:00:00.000Z
   category: devtools-other
 profile:
-  summary: Devin is an AI software engineer that handles pull requests, bug fixes, refactors, and migrations through a web workspace, a CLI, and a desktop app.
-  description: Devin is an AI software engineering platform, used from a browser workspace, a command-line tool, and Devin Desktop.
+  summary: Devin is an AI software engineer.
+  description: Devin is an AI software engineer.
   links:
     site: https://devin.ai
 sources:
@@ -57,14 +57,14 @@ offers:
               minor_units: 5000000
             kind: up-to
         - benefit_id: ben_03
-          description: Unlimited seats, invitations to founder meetups, product deep-dives, and early access previews with the Cognition team, and a Devin swag pack.
+          description: Invitations to founder meetups, office hours, product deep-dives, and early access previews with the Cognition team, and an exclusive Devin swag pack.
           kind: other
     eligibility:
       rule:
         kind: manual
         criterion_id: cri_01
-        reason: vendor-discretion
-        statement: The applicant is a startup that applies with details about its company; Devin reviews applications on a rolling basis.
+        reason: not-machine-evaluable
+        statement: The applicant is an early-stage VC-backed startup, or a bootstrapped startup with significant market traction.
     roles:
       terms_authority_entity_id: ent_010f5dtwe926ckmqd050jfvq8f
       access_operator_entity_id: ent_010f5dtwe926ckmqd050jfvq8f
