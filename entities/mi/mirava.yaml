@@ -10,7 +10,7 @@ entity:
       valid_from: 2026-08-04T16:30:57.768Z
   category: marketing
 profile:
-  description: Mirava is a monetisation intelligence platform that helps optimize an app's subscription pricing across over 170 countries.
+  description: Mirava is a monetisation intelligence platform that helps optimize an app's subscription pricing across 175+ storefronts.
   links:
     site: https://www.mirava.io
   summary: Mirava is a monetisation intelligence platform for app-store pricing.
@@ -48,10 +48,8 @@ offers:
             basis_points: 5000
             kind: exact
       consideration:
-        amount:
-          currency: USD
-          minor_units: 24950
-        kind: fixed
+        kind: variable
+        description: The startup pays a discounted price for the yearly plan per app.
     eligibility:
       rule:
         kind: all
