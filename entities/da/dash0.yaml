@@ -91,7 +91,6 @@ offers:
     access:
       availability: public
       method: form
-      url: https://www.dash0.com/dash0-for-startups
-      instructions: On the Dash0 for Startups page, select Apply now if you are a startup.
+      url: https://www.dash0.com/solutions/startups
     source_ids:
       - src_2041fb1c98f762daa07de98bcaeef74d1a33dd92d87c4b784f819b5c54f987d6
