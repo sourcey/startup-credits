@@ -10,8 +10,8 @@ entity:
       valid_from: 2026-09-07T16:14:00.000Z
   category: ai-ml
 profile:
-  summary: Inference.net provides managed AI infrastructure for deploying and monitoring models.
-  description: Inference.net provides managed AI infrastructure to deploy, monitor, trace, train, and evaluate AI models.
+  summary: Inference.net provides an API to call open-weight flagship models.
+  description: Inference.net provides an API to call open-weight flagship models with drop-in OpenAI Chat Completions and Anthropic Messages compatibility.
   links:
     site: https://inference.net/
 sources:
@@ -59,7 +59,7 @@ offers:
     access:
       availability: public
       method: form
-      instructions: Fill out the form on the Inference.net AI Compute Grants page and the team will be in touch.
+      instructions: Fill out the form on the Inference.net AI Compute Grants page.
       url: https://inference.net/grants/
     source_ids:
       - src_cf23ea3901fea53c636e3546206a4798868f3b12cfdd9c1c80c267e2d866a4ce
