@@ -11,7 +11,7 @@ entity:
   category: payments-fintech
 profile:
   summary: FabricBloc provides APIs and a macOS Studio for building onchain products, including wallets, tokens, NFTs, and vaults.
-  description: FabricBloc provides APIs and a macOS Studio for creating and operating onchain wallets, tokens, NFTs, vaults, analytics, and scoped agent workflows.
+  description: FabricBloc helps teams create onchain products through APIs for iOS, Android, REST, and MCP, plus Studio for macOS.
   links:
     site: https://fabricbloc.com/
 sources:
@@ -54,7 +54,7 @@ offers:
           description: Early access to new APIs and features.
           kind: other
         - benefit_id: ben_05
-          description: Co-marketing for your launch.
+          description: Co-marketing for launch.
           kind: other
       consideration:
         kind: none
