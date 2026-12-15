@@ -10,8 +10,8 @@ entity:
       valid_from: 2026-09-01T20:14:00.000Z
   category: ai-ml
 profile:
-  summary: Novita AI is an AI cloud for developers and agents, offering serverless model APIs, an agent sandbox, and GPU cloud on one platform.
-  description: Novita AI provides serverless Model APIs for LLM, image, audio, and video models, secure Agent Sandbox environments, and GPU cloud capacity.
+  summary: Novita AI is an AI cloud for developers that offers serverless model APIs, dedicated inference endpoints, and an agent sandbox on one platform.
+  description: Novita AI provides serverless model APIs for text, image, audio, and video models, dedicated inference endpoints, and secure agent sandbox environments.
   links:
     site: https://novita.ai
 sources:
