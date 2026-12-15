@@ -10,8 +10,8 @@ entity:
       valid_from: 2026-08-30T23:20:00Z
   category: hosting-infra
 profile:
-  summary: Serverspace is a cloud provider offering Linux, Windows, and GPU VPS, managed Kubernetes, networking, CDN, and hosting, with servers in the USA, the Netherlands, Kazakhstan, Canada, the UAE, and Brazil.
-  description: Serverspace is a cloud platform for deploying servers, storage, networks, Kubernetes, CDN, and infrastructure automation through one control panel.
+  summary: Serverspace is a cloud provider offering servers, CDN, Kubernetes, and networking.
+  description: Serverspace is a cloud platform for deploying servers, CDN, Kubernetes, and private networks across six locations.
   links:
     site: https://serverspace.us/home-page/
 sources:
