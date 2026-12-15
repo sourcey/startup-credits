@@ -28,8 +28,8 @@ offers:
       effective_from: 2026-07-27T07:41:23.500Z
     economics:
       consideration:
-        kind: unknown
-        description: The source record did not establish separate consideration.
+        kind: variable
+        description: The startup pays a discounted price for JetBrains tools.
       benefits:
         - benefit_id: ben_primary
           description: Up to 50% off
@@ -39,10 +39,24 @@ offers:
             basis_points: 5000
     eligibility:
       rule:
-        kind: manual
-        criterion_id: cri_requirement_01
-        statement: Designed for startups, incubators, and accelerators.
-        reason: not-machine-evaluable
+        kind: all
+        rules:
+          - kind: manual
+            criterion_id: cri_privately_owned
+            statement: The company is privately owned.
+            reason: not-machine-evaluable
+          - kind: predicate
+            criterion_id: cri_age
+            statement: The company was established within the last five years.
+            fact: company.age_months
+            operator: lte
+            value:
+              type: number
+              value: 60
+          - kind: manual
+            criterion_id: cri_website
+            statement: The company has a website or other discoverable online presence.
+            reason: not-machine-evaluable
     roles:
       terms_authority_entity_id: ent_01kyh8fpe356hh7ddbmyxymn14
       access_operator_entity_id: ent_01kyh8fpe356hh7ddbmyxymn14
