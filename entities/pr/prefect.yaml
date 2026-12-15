@@ -39,8 +39,8 @@ offers:
       effective_from: 2026-08-07T16:48:51.572Z
     economics:
       consideration:
-        kind: unknown
-        description: The pages do not state the discounted Team plan price or any separate consideration.
+        kind: variable
+        description: The offer is a discount on the paid Team plan.
       benefits:
         - benefit_id: ben_01
           description: Credits and savings on the Team plan.
