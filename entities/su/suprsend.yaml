@@ -11,7 +11,7 @@ entity:
   category: communication
 profile:
   summary: SuprSend provides a centralized platform to manage communication channels and deploy notification infrastructure.
-  description: SuprSend provides a unified API and flexible infrastructure to automate notification workflows and trigger notifications across channels including email, SMS, push, WhatsApp, and Slack.
+  description: SuprSend provides a unified API and flexible infrastructure to automate notification workflows and trigger notifications across all channels.
   links:
     site: https://www.suprsend.com
 sources:
