@@ -58,9 +58,9 @@ offers:
     eligibility:
       rule:
         kind: manual
-        criterion_id: cri_early_stage_startup
-        reason: external-verification
-        statement: Eligible early-stage startups can get 70% off a one-year DHTMLX license for up to 3 developers, including use in SaaS applications, full PRO functionality, and official technical support.
+        criterion_id: cri_vendor_approval
+        reason: vendor-discretion
+        statement: DHTMLX reviews applications and reserves the right to decline them.
     roles:
       terms_authority_entity_id: ent_01m6y3qtn97bpf3vrnbbsv6f7b
       access_operator_entity_id: ent_01m6y3qtn97bpf3vrnbbsv6f7b
