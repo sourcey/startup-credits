@@ -58,7 +58,8 @@ offers:
               currency: USD
               minor_units: 20000000
       consideration:
-        kind: none
+        kind: variable
+        description: Applicants must have an AWS account on a Paid Tier Plan.
     eligibility:
       rule:
         kind: all
@@ -114,7 +115,8 @@ offers:
               currency: USD
               minor_units: 500000
       consideration:
-        kind: none
+        kind: variable
+        description: Applicants must have an AWS account on a Paid Tier Plan.
     eligibility:
       rule:
         kind: all
@@ -197,7 +199,8 @@ offers:
               minor_units: 20000000
             kind: up-to
       consideration:
-        kind: none
+        kind: variable
+        description: Applicants must have an AWS account on a Paid Tier Plan.
     eligibility:
       rule:
         criterion_id: cri_01
