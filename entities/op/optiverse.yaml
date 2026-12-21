@@ -50,7 +50,7 @@ offers:
       rule:
         kind: manual
         criterion_id: program_requirements
-        statement: Optiverse reviews startup applications and selects teams based on fit, available capacity and the information in their application.
+        statement: One grant per company, for the selected startup’s own team and workspace only. Optiverse reviews every application for fit, capacity and the information supplied. A referral does not guarantee acceptance. Duplicate, misleading or proxy applications can be rejected or removed. Access cannot be sold, transferred or used for third-party workspaces.
         reason: not-machine-evaluable
     roles:
       terms_authority_entity_id: ent_01mac6d5h4ehnw358dmzy77jq9
