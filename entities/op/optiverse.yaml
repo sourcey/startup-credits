@@ -1,0 +1,65 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01mac6d5h4ehnw358dmzy77jq9
+  slug: optiverse
+  slug_aliases: []
+  name: Optiverse
+  domains:
+    - value: optiverse.ai
+      role: primary
+      valid_from: 2026-12-21T11:39:49.666Z
+  category: productivity
+profile:
+  summary: Optiverse turns meetings into searchable notes, decisions and follow-up tasks.
+  description: Optiverse helps teams capture meetings, search past decisions and track follow-up work.
+  links:
+    site: https://www.optiverse.ai
+sources:
+  - source_id: src_c1eba7f9e85c74a78109415a283b805268e21db7cc3b7287a5521d5124d0ccc2
+    url: https://www.optiverse.ai/startups
+programs:
+  - program_id: prg_01mac6d5h4prrqptg1yfp49se7
+    program_slug: optiverse-startup-program
+    program_slug_aliases: []
+    title: Optiverse Startup Program
+    summary: Optiverse gives selected startup teams six months of access to its Business plan.
+    source_ids:
+      - src_c1eba7f9e85c74a78109415a283b805268e21db7cc3b7287a5521d5124d0ccc2
+offers:
+  - offer_id: off_01mac6d5h4zzt47epvsa2srsbr
+    program_id: prg_01mac6d5h4prrqptg1yfp49se7
+    offer_slug: business-licenses
+    offer_slug_aliases: []
+    title: Five Optiverse Business licenses for six months
+    summary: Selected startups get five licenses for the Business plan at no license cost for six months.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T11:39:49.666Z
+    economics:
+      benefits:
+        - benefit_id: business_licenses
+          kind: free-service
+          description: Five Business licenses at no license cost for six months.
+          service: Optiverse Business
+          duration:
+            kind: exact
+            value: P6M
+      consideration:
+        kind: none
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: program_requirements
+        statement: Optiverse reviews startup applications and selects teams based on fit, available capacity and the information in their application.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac6d5h4ehnw358dmzy77jq9
+      access_operator_entity_id: ent_01mac6d5h4ehnw358dmzy77jq9
+    access:
+      availability: public
+      method: form
+      url: https://www.optiverse.ai/startups
+      instructions: Complete the startup application on the program page. Optiverse contacts selected teams by email.
+    source_ids:
+      - src_c1eba7f9e85c74a78109415a283b805268e21db7cc3b7287a5521d5124d0ccc2
+authority_intent: community
