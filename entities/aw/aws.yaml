@@ -58,7 +58,8 @@ offers:
               currency: USD
               minor_units: 20000000
       consideration:
-        kind: none
+        kind: variable
+        description: Applicants must have an AWS account on a Paid Tier Plan.
     eligibility:
       rule:
         kind: all
@@ -114,7 +115,8 @@ offers:
               currency: USD
               minor_units: 500000
       consideration:
-        kind: none
+        kind: variable
+        description: Applicants must have an AWS account on a Paid Tier Plan.
     eligibility:
       rule:
         kind: all
@@ -197,13 +199,14 @@ offers:
               minor_units: 20000000
             kind: up-to
       consideration:
-        kind: none
+        kind: variable
+        description: Applicants must have an AWS account on a Paid Tier Plan.
     eligibility:
       rule:
         criterion_id: cri_01
         kind: manual
         reason: vendor-discretion
-        statement: Apply for AWS Activate Credits as a startup
+        statement: The startup must be pre-Series B, founded within the past 10 years and have an AWS account on a Paid Tier Plan. It must be new to Activate credits or request more credits than it previously received.
     roles:
       terms_authority_entity_id: ent_01kyh8fpe10b164tj935t8k5zb
       access_operator_entity_id: ent_01kyh8fpe10b164tj935t8k5zb
