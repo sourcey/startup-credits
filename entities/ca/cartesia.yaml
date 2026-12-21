@@ -10,12 +10,13 @@ entity:
       valid_from: 2026-08-02T16:00:00.000Z
   category: ai-ml
 profile:
-  description: Cartesia provides a real-time voice AI platform including Sonic text-to-speech, Ink speech-to-text, and Line voice agents.
+  summary: Cartesia provides voice AI tools for speech generation, transcription and voice agents.
+  description: Cartesia provides a real-time voice AI platform including Sonic text-to-speech, Ink speech-to-text, and Managed Agents.
   links:
     site: https://cartesia.ai
 sources:
   - source_id: src_bd16d2e9422b77a06d43298f0fe534e00ec8df0141f31bdb3b912a86cb2ebca1
-    url: https://cartesia.ai/startups
+    url: https://www.cartesia.ai/startups
 programs:
   - program_id: prg_01kz1mc896bvvhc06ftj9hwh0d
     program_slug: cartesia-startups-grant
@@ -31,7 +32,7 @@ offers:
     offer_slug_aliases:
       - cartesia-startups-grant
     title: 12 months free on the full Cartesia voice AI stack
-    summary: "12 months free on the full Cartesia voice AI stack: 8M Sonic & Ink credits/month, $300/month agent credits, 2x rollover, higher concurrency; over $8,000 total value. Recipients grant Cartesia logo/marketing use and post on request."
+    summary: The grant covers 12 months on Scale with 8 million shared Sonic and Ink credits and $299 in Managed Agents credits each month. Participants agree to marketing use of their logo and social posts on request.
     lifecycle:
       status: active
       effective_from: 2026-08-02T16:00:00.000Z
@@ -41,13 +42,13 @@ offers:
         description: Recipients share their logo and grant Cartesia the right to use their name and logo across marketing materials. Participants also agree to post about the grant on social media if Cartesia requests it.
       benefits:
         - benefit_id: ben_primary
-          description: 12 months free on the full Cartesia stack, including 8M Sonic & Ink credits per month plus $300/month in agent credits, with 2x credit rollover and high concurrency limits; advertised as over $8,000 in total value
+          description: A free year on Scale includes 8 million shared Sonic and Ink credits and $299 in Managed Agents credits each month. Unused model credits roll over up to twice the monthly allowance.
           kind: other
     eligibility:
       rule:
         kind: manual
         criterion_id: cri_requirement_01
-        statement: Startups at any stage are eligible; students and one-off projects are considered on a case-by-case basis. Applications are reviewed and acceptance decisions are communicated within a week.
+        statement: Startups at any stage are eligible; students and one-off projects are considered on a case-by-case basis. Cartesia reviews applications on a rolling basis and aims to respond within a week.
         reason: not-machine-evaluable
     roles:
       terms_authority_entity_id: ent_01kz1mc89687bg7rm79pjm8v5x
@@ -55,6 +56,6 @@ offers:
     access:
       availability: public
       method: form
-      url: https://cartesia.ai/startups
+      url: https://www.cartesia.ai/startups
     source_ids:
       - src_bd16d2e9422b77a06d43298f0fe534e00ec8df0141f31bdb3b912a86cb2ebca1
