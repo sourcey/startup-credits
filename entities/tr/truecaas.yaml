@@ -1,0 +1,91 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01mac6f5e0r72wmej868abdxah
+  slug: truecaas
+  slug_aliases: []
+  name: TrueCaaS
+  domains:
+    - value: truecaas.io
+      role: primary
+      valid_from: 2026-12-21T11:40:55.102Z
+  category: auth-security
+profile:
+  summary: TrueCaaS provides identity and access control infrastructure for software products.
+  description: TrueCaaS offers authentication and authorization tools for software teams.
+  links:
+    site: https://www.truecaas.io
+sources:
+  - source_id: src_f8e94e9c31aa0c86ab695be7ae88472a32b6e0862947491307bf7c24024a1649
+    url: https://www.truecaas.io/startups
+  - source_id: src_50303807bd4745d5a1e16bd5d31a1823625bd6e451aa881ca5c9457979782766
+    url: https://www.truecaas.io/startups/offer
+  - source_id: src_be892eea79e37c997e1715a978b08198ca08ba9020bfe1d5222e942083e6b5f7
+    url: https://www.truecaas.io/startups/eligibility
+  - source_id: src_c8970c70ae9ce01e7b10f7b0863b5c89d2edf0516014e20679a14e1b540737c8
+    url: https://www.truecaas.io/startups/faqs
+  - source_id: src_12150817cbe93504025826dcc1ac21777c0448788fb003fdf5d30ee53e77cdf3
+    url: https://www.truecaas.io/startups/how-it-works
+  - source_id: src_a00bedafe157d57b082432ec43f4734b091621b84661d77eaba48609c9afb66b
+    url: https://www.truecaas.io/startups/apply
+programs:
+  - program_id: prg_01mac6f5e0xz50t4e1bmrzz6em
+    program_slug: truecaas-startup-program
+    program_slug_aliases: []
+    title: TrueCaaS for Startups
+    summary: TrueCaaS discounts the monthly base price of its Starter and Growth plans for approved startups.
+    source_ids:
+      - src_f8e94e9c31aa0c86ab695be7ae88472a32b6e0862947491307bf7c24024a1649
+      - src_50303807bd4745d5a1e16bd5d31a1823625bd6e451aa881ca5c9457979782766
+      - src_be892eea79e37c997e1715a978b08198ca08ba9020bfe1d5222e942083e6b5f7
+      - src_c8970c70ae9ce01e7b10f7b0863b5c89d2edf0516014e20679a14e1b540737c8
+      - src_12150817cbe93504025826dcc1ac21777c0448788fb003fdf5d30ee53e77cdf3
+      - src_a00bedafe157d57b082432ec43f4734b091621b84661d77eaba48609c9afb66b
+offers:
+  - offer_id: off_01mac6f5e0f948cnddmttx8ant
+    program_id: prg_01mac6f5e0xz50t4e1bmrzz6em
+    offer_slug: starter-growth-discount
+    offer_slug_aliases: []
+    title: 50% off TrueCaaS Starter or Growth for six months
+    summary: Approved startups get half off the monthly SaaS base subscription for six months and one introductory technical onboarding session.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T11:40:55.102Z
+    economics:
+      benefits:
+        - benefit_id: subscription_discount
+          kind: discount
+          description: 50% off the monthly base subscription for either Starter or Growth.
+          percentage:
+            kind: exact
+            basis_points: 5000
+          duration:
+            kind: exact
+            value: P6M
+        - benefit_id: technical_session
+          kind: other
+          description: One introductory session to plan the first integration.
+      consideration:
+        kind: variable
+        description: The startup pays half the monthly base price for six months, then standard pricing. Taxes, usage charges, SMS, add-ons and extra services are excluded from the discount.
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: program_requirements
+        statement: New monthly Starter or Growth SaaS customers can apply. Early-stage software businesses need a product or MVP, an access-control need and an integration lead. Funding is optional. TrueCaaS reviews fit, readiness and capacity. One offer per company, with no stacking. Existing customers and teams considering annual billing, Licensed or Managed deployments should contact TrueCaaS separately.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac6f5e0r72wmej868abdxah
+      access_operator_entity_id: ent_01mac6f5e0r72wmej868abdxah
+    access:
+      availability: public
+      method: form
+      url: https://www.truecaas.io/startups/apply
+      instructions: Describe the product, access requirements and expected integration timeline. TrueCaaS reviews the application and confirms the plan, dates and pricing before activation.
+    source_ids:
+      - src_f8e94e9c31aa0c86ab695be7ae88472a32b6e0862947491307bf7c24024a1649
+      - src_50303807bd4745d5a1e16bd5d31a1823625bd6e451aa881ca5c9457979782766
+      - src_be892eea79e37c997e1715a978b08198ca08ba9020bfe1d5222e942083e6b5f7
+      - src_c8970c70ae9ce01e7b10f7b0863b5c89d2edf0516014e20679a14e1b540737c8
+      - src_12150817cbe93504025826dcc1ac21777c0448788fb003fdf5d30ee53e77cdf3
+      - src_a00bedafe157d57b082432ec43f4734b091621b84661d77eaba48609c9afb66b
+authority_intent: community
