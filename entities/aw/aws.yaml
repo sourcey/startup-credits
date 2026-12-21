@@ -73,7 +73,7 @@ offers:
             statement: Company was founded within the last 10 years.
           - kind: manual
             criterion_id: portfolio_access
-            statement: Must be pre-Series B and apply with an AWS Activate Provider Org ID; AWS also reviews prior credits and other application requirements.
+            statement: Applicants must be pre-Series B, have an AWS account on a Paid Tier Plan and an Org ID from an AWS Activate Provider, and either be new to Activate credits or request more credits than they previously received.
             reason: external-verification
     roles:
       terms_authority_entity_id: ent_01kyh8fpe10b164tj935t8k5zb
