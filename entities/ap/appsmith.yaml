@@ -22,7 +22,7 @@ programs:
     program_slug: appsmith-startup-program
     program_slug_aliases: []
     title: Appsmith Startup Program
-    summary: Appsmith gives qualifying early-stage startups platform credits, Business-plan features, and access to its developer advocates.
+    summary: The Appsmith Startup Program ended. It gave qualifying early-stage startups platform credits, Business-plan features, and access to its developer advocates.
     source_ids:
       - src_1acf478a66e0d3a4d67b1be92a47b4bdd85739d2b2f5acddf284b7289661a7e7
 offers:
@@ -31,9 +31,9 @@ offers:
     offer_slug: 30000-appsmith-credits
     offer_slug_aliases: []
     title: $30,000 in Appsmith credits for 12 months
-    summary: Qualifying startups receive $30,000 in Appsmith credits valid for 12 months, all Business-plan features, and access to Appsmith developer advocates.
+    summary: The program offered qualifying startups $30,000 in Appsmith credits valid for 12 months, all Business-plan features, and access to Appsmith developer advocates.
     lifecycle:
-      status: active
+      status: ended
       effective_from: 2026-09-01T10:07:37.339Z
     economics:
       consideration:
@@ -85,9 +85,7 @@ offers:
       terms_authority_entity_id: ent_6br01mq0rfb1v8bwz7xkd6tmaz
       access_operator_entity_id: ent_6br01mq0rfb1v8bwz7xkd6tmaz
     access:
-      availability: public
-      instructions: Use the Join now link on Appsmith's public startup-program page to submit the enrollment form; Appsmith states that its team will schedule a call afterward.
-      method: form
-      url: https://docs.google.com/forms/d/e/1FAIpQLSeoKy2M_2jhzu_hhBd2DTuev93R-AvDBf1N1KK6DGrFm9E4ag/viewform
+      availability: other
+      method: other
     source_ids:
       - src_1acf478a66e0d3a4d67b1be92a47b4bdd85739d2b2f5acddf284b7289661a7e7
