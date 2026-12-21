@@ -18,7 +18,7 @@ sources:
   - source_id: src_69309b819e80f182ea81c33481746fa4d46cce19b0ae039b212d0b17a2690d02
     url: https://www.alibabacloud.com/
   - source_id: src_9815e8ce2d3dfdfb2b9c0cb6a994b3de2ad9828ecd11f59da00b3036699d049d
-    url: https://www.alibabacloud.com/startup/ai
+    url: https://www.alibabacloud.com/en/startup/ai
   - source_id: src_875ece4b0a64c6a8ee30d800441f4d0c6371641f72de84417e10c06d146c4e0d
     url: https://www.alibabacloud.com/startup/terms-and-conditions
 programs:
@@ -45,7 +45,7 @@ offers:
       benefits:
         - benefit_id: cloud_credits
           kind: credit
-          description: Up to $120,000 in cloud credits for the recipient’s own use. Credits cannot be transferred to customers or applied to domain purchases, CDN, Alibaba Cloud Academy, Marketplace or prepaid products and services.
+          description: Up to $120,000 in cloud credits for the recipient’s own use. Credits cannot be transferred to customers or applied to domain purchases, CDN, Alibaba Cloud Academy, Marketplace or prepaid products and services. Validity varies by credit amount. The account manager can provide details.
           value:
             kind: up-to
             amount:
@@ -72,7 +72,7 @@ offers:
     access:
       availability: public
       method: form
-      url: https://www.alibabacloud.com/startup/ai
+      url: https://www.alibabacloud.com/en/startup/ai
       instructions: Complete the online AI Catalyst Program application on the program page using a valid Alibaba Cloud account. Alibaba Cloud may request additional information by email.
     source_ids:
       - src_9815e8ce2d3dfdfb2b9c0cb6a994b3de2ad9828ecd11f59da00b3036699d049d
