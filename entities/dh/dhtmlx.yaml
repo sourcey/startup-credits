@@ -60,7 +60,7 @@ offers:
         kind: manual
         criterion_id: cri_vendor_approval
         reason: vendor-discretion
-        statement: DHTMLX reviews applications and reserves the right to decline them.
+        statement: Companies and individuals applying for a Startup license must complete the qualification questionnaire sent by email and meet the program criteria. DHTMLX verifies eligibility and may decline an application.
     roles:
       terms_authority_entity_id: ent_01m6y3qtn97bpf3vrnbbsv6f7b
       access_operator_entity_id: ent_01m6y3qtn97bpf3vrnbbsv6f7b
@@ -68,7 +68,7 @@ offers:
       availability: public
       method: form
       url: https://dhtmlx.com/docs/startups/
-      instructions: Submit the form on the DHTMLX Startup Program page with first and last name, email and comments; DHTMLX replies within a couple of business days and a qualified applicant receives a purchase link with the discounted price.
+      instructions: Submit the request form and complete the qualification questionnaire DHTMLX sends by email. Qualified applicants receive a purchase link with the discounted price.
     terms_url: https://dhtmlx.com/docs/startups/
     source_ids:
       - src_3371031e54fb8586459ae2db1e9184ba02d80bc44459d13c7cea7cb0e1600312
