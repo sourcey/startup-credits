@@ -1,0 +1,75 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01mac6d5h4ehnw358dmzy77jq9
+  slug: optiverse
+  slug_aliases: []
+  name: Optiverse
+  domains:
+    - value: optiverse.ai
+      role: primary
+      valid_from: 2026-12-21T11:39:49.666Z
+  category: productivity
+profile:
+  summary: Optiverse turns meetings into searchable notes, decisions and follow-up tasks.
+  description: Optiverse helps teams capture meetings, search past decisions and track follow-up work.
+  links:
+    site: https://www.optiverse.ai
+sources:
+  - source_id: src_c1eba7f9e85c74a78109415a283b805268e21db7cc3b7287a5521d5124d0ccc2
+    url: https://www.optiverse.ai/startups
+  - source_id: src_15240ea01492fca176932d9fc175aa5a6820afeabe19ccef0ba30a38214a697f
+    url: https://www.optiverse.ai/blog/introducing-the-optiverse-startup-grant-program
+programs:
+  - program_id: prg_01mac6d5h4prrqptg1yfp49se7
+    program_slug: optiverse-startup-program
+    program_slug_aliases: []
+    title: Optiverse Startup Grant Program
+    summary: Optiverse gives selected startup teams six months of access to its Business plan.
+    source_ids:
+      - src_c1eba7f9e85c74a78109415a283b805268e21db7cc3b7287a5521d5124d0ccc2
+      - src_15240ea01492fca176932d9fc175aa5a6820afeabe19ccef0ba30a38214a697f
+offers:
+  - offer_id: off_01mac6d5h4zzt47epvsa2srsbr
+    program_id: prg_01mac6d5h4prrqptg1yfp49se7
+    offer_slug: business-licenses
+    offer_slug_aliases: []
+    title: Five Optiverse Business licenses for six months
+    summary: Selected startups get five licenses for the Business plan at no license cost for six months.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T11:39:49.666Z
+    economics:
+      benefits:
+        - benefit_id: business_licenses
+          kind: free-service
+          description: Five Business licenses at no license cost for six months, limited to the selected startup’s own team and workspace. Licenses cannot be sold or transferred or used to operate another party’s workspace.
+          service: Optiverse Business
+          duration:
+            kind: exact
+            value: P6M
+      consideration:
+        kind: none
+    eligibility:
+      rule:
+        kind: all
+        rules:
+          - kind: manual
+            criterion_id: grant_selection
+            statement: Optiverse selects applicants based on fit, program capacity and the submitted information. Both bootstrapped and funded startups may apply. An incubator referral does not guarantee acceptance.
+            reason: vendor-discretion
+          - kind: manual
+            criterion_id: company_limit
+            statement: Each company can receive only one grant. Optiverse may decline or remove duplicate, misleading or proxy applications.
+            reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac6d5h4ehnw358dmzy77jq9
+      access_operator_entity_id: ent_01mac6d5h4ehnw358dmzy77jq9
+    access:
+      availability: public
+      method: form
+      url: https://www.optiverse.ai/startups
+      instructions: Describe the company, its customers and traction on the startup application form. Optiverse contacts selected teams by email.
+    source_ids:
+      - src_c1eba7f9e85c74a78109415a283b805268e21db7cc3b7287a5521d5124d0ccc2
+      - src_15240ea01492fca176932d9fc175aa5a6820afeabe19ccef0ba30a38214a697f
+authority_intent: community
