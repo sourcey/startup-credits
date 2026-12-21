@@ -10,18 +10,19 @@ entity:
       valid_from: 2026-08-06T17:00:00.000Z
   category: ai-ml
 profile:
+  summary: Corti provides AI models and APIs for speech, coding and agents in critical industries.
   description: Corti provides healthcare-native AI models and APIs for clinical conversations, medical coding, and structured clinical documentation.
   links:
     site: https://www.corti.ai
 sources:
   - source_id: src_6aa1946fed974ccf46129bdb6fabb3e5c538a4b924eb8935598eb7c27ba829a8
-    url: https://www.corti.ai/corti-for-startups
+    url: https://corti.ai/startups
 programs:
   - program_id: prg_01kzc0pc46rvs9t79f9rpfh3xd
     program_slug: corti-for-startups
     program_slug_aliases: []
     title: Corti for Startups
-    summary: Corti for Startups gives qualifying healthcare, clinical workflow, and life sciences startups API credits and healthcare AI roadmap support.
+    summary: Corti for Startups gives qualifying startups building AI for critical industries API credits and roadmap support.
     source_ids:
       - src_6aa1946fed974ccf46129bdb6fabb3e5c538a4b924eb8935598eb7c27ba829a8
 offers:
@@ -78,6 +79,7 @@ offers:
     access:
       availability: public
       method: form
-      url: https://www.corti.ai/startups
+      url: https://corti.ai/startups
+      instructions: Open the Corti for Startups application form and describe your company, use case and plans for using the platform.
     source_ids:
       - src_6aa1946fed974ccf46129bdb6fabb3e5c538a4b924eb8935598eb7c27ba829a8
