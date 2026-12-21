@@ -1,0 +1,117 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01mac6dbj2gf3hk715pzk4de4v
+  slug: zilliz
+  slug_aliases: []
+  name: Zilliz
+  domains:
+    - value: zilliz.com
+      role: primary
+      valid_from: 2026-12-21T11:39:55.841Z
+  category: databases
+profile:
+  summary: Zilliz provides vector database infrastructure for AI applications.
+  description: Zilliz Cloud supports vector search for AI applications.
+  links:
+    site: https://zilliz.com
+sources:
+  - source_id: src_94a9d9e3120054c1ebafa8a9b593443420d02ceff42232d9a48769a134020de4
+    url: https://zilliz.com/zilliz-for-startups
+programs:
+  - program_id: prg_01mac6dbj25mtr1jr5m7d27ab6
+    program_slug: zilliz-startup-program
+    program_slug_aliases: []
+    title: Zilliz AI Startup Program
+    summary: Zilliz offers cloud credits and engineering support to early-stage AI startups.
+    source_ids:
+      - src_94a9d9e3120054c1ebafa8a9b593443420d02ceff42232d9a48769a134020de4
+offers:
+  - offer_id: off_01mac6dbj26m4pg4t86r0feby3
+    program_id: prg_01mac6dbj25mtr1jr5m7d27ab6
+    offer_slug: starter-cloud-credits
+    offer_slug_aliases: []
+    title: Up to $1,000 in Zilliz Cloud Starter credits
+    summary: The Starter tier offers AI startups up to $1,000 in cloud credits for 12 months, engineering guidance and a follow-on discount.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T11:39:55.841Z
+    economics:
+      benefits:
+        - benefit_id: cloud_credits
+          kind: credit
+          description: Up to $1,000 in Zilliz Cloud credits, valid for 12 months.
+          value:
+            kind: up-to
+            amount:
+              currency: USD
+              minor_units: 100000
+          duration:
+            kind: exact
+            value: P1Y
+        - benefit_id: support
+          kind: other
+          description: Priority support on Slack, help getting started and a discount after the credits are used.
+      consideration:
+        kind: variable
+        description: Applicants must be willing to work with Zilliz on a case study.
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: program_requirements
+        statement: AI startups must have been founded within the past three years, raised at least a Seed round, be building an AI application and be willing to collaborate on a case study.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac6dbj2gf3hk715pzk4de4v
+      access_operator_entity_id: ent_01mac6dbj2gf3hk715pzk4de4v
+    access:
+      availability: public
+      method: form
+      url: https://zilliz.com/zilliz-for-startups
+      instructions: Use the application form on the Zilliz AI Startup Program page.
+    source_ids:
+      - src_94a9d9e3120054c1ebafa8a9b593443420d02ceff42232d9a48769a134020de4
+  - offer_id: off_01mac6dbj21spk7ydavmkfsptz
+    program_id: prg_01mac6dbj25mtr1jr5m7d27ab6
+    offer_slug: partner-cloud-credits
+    offer_slug_aliases: []
+    title: Up to $10,000 in Zilliz Cloud Partner credits
+    summary: The Partner tier offers AI startups up to $10,000 in cloud credits for 12 months, technical guidance, joint marketing and a follow-on discount.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T11:39:55.841Z
+    economics:
+      benefits:
+        - benefit_id: cloud_credits
+          kind: credit
+          description: Up to $10,000 in Zilliz Cloud credits, valid for 12 months.
+          value:
+            kind: up-to
+            amount:
+              currency: USD
+              minor_units: 1000000
+          duration:
+            kind: exact
+            value: P1Y
+        - benefit_id: support
+          kind: other
+          description: Priority Slack support, architecture review, performance tuning, joint marketing and a discount after the credits are used.
+      consideration:
+        kind: variable
+        description: Applicants must be willing to work with Zilliz on a case study.
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: program_requirements
+        statement: AI startups must have been founded within the past three years, raised Series A or later, be building an AI application and be willing to collaborate on a case study.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac6dbj2gf3hk715pzk4de4v
+      access_operator_entity_id: ent_01mac6dbj2gf3hk715pzk4de4v
+    access:
+      availability: public
+      method: form
+      url: https://zilliz.com/zilliz-for-startups
+      instructions: Use the application form on the Zilliz AI Startup Program page.
+    source_ids:
+      - src_94a9d9e3120054c1ebafa8a9b593443420d02ceff42232d9a48769a134020de4
+authority_intent: community
