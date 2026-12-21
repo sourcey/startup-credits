@@ -70,20 +70,30 @@ offers:
             value:
               type: number
               value: 120
-            statement: Company was founded within the last 10 years.
+            statement: The startup must have been founded in the past 10 years.
           - kind: manual
             criterion_id: portfolio_access
-            statement: Must be pre-Series B and apply with an AWS Activate Provider Org ID; AWS also reviews prior credits and other application requirements.
+            statement: The startup must be affiliated with an AWS Activate Provider and have its Org ID, a functioning company website and an AWS account on a Paid Tier Plan.
+            reason: external-verification
+          - kind: manual
+            criterion_id: funding_stage
+            statement: The startup must be pre-Series B. If it has raised funding, the most recent round must be within the past 12 months.
+            reason: external-verification
+          - kind: manual
+            criterion_id: prior_credits
+            statement: Applicants must be new to AWS Activate credits or request more than the value they previously received.
             reason: external-verification
     roles:
       terms_authority_entity_id: ent_01kyh8fpe10b164tj935t8k5zb
       access_operator_entity_id: ent_01kyh8fpe10b164tj935t8k5zb
     access:
-      availability: public
+      availability: referral
       method: form
       url: https://aws.amazon.com/startups/join?destination=/credits/apply
+      instructions: Complete your AWS Activate profile, choose Portfolio and enter the Org ID supplied by your AWS Activate Provider in the application.
     source_ids:
       - src_f6197d69cf4158099548005ec44644b6d0d768eff10c139830a6989688f59fd0
+      - src_cf2af0a7186d9689ec442ec8389c719ceca156824afc8c204bf2ebd32be186f0
   - offer_id: off_01kz5x2kqcj2pfkaqpdwx0ywsd
     program_id: prg_01kyyjpn03angf9erfjwke4c42
     offer_slug: aws-activate-founders-credits
