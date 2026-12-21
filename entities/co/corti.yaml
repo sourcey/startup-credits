@@ -10,18 +10,19 @@ entity:
       valid_from: 2026-08-06T17:00:00.000Z
   category: ai-ml
 profile:
+  summary: Corti provides AI models and APIs for speech, coding and agents in critical industries.
   description: Corti provides healthcare-native AI models and APIs for clinical conversations, medical coding, and structured clinical documentation.
   links:
     site: https://www.corti.ai
 sources:
   - source_id: src_6aa1946fed974ccf46129bdb6fabb3e5c538a4b924eb8935598eb7c27ba829a8
-    url: https://www.corti.ai/corti-for-startups
+    url: https://corti.ai/startups
 programs:
   - program_id: prg_01kzc0pc46rvs9t79f9rpfh3xd
     program_slug: corti-for-startups
     program_slug_aliases: []
     title: Corti for Startups
-    summary: Corti for Startups gives qualifying healthcare, clinical workflow, and life sciences startups API credits and healthcare AI roadmap support.
+    summary: Corti for Startups gives qualifying startups building AI for critical industries API credits and roadmap support.
     source_ids:
       - src_6aa1946fed974ccf46129bdb6fabb3e5c538a4b924eb8935598eb7c27ba829a8
 offers:
@@ -61,31 +62,24 @@ offers:
         kind: all
         rules:
           - criterion_id: cri_01
-            fact: company.stage
-            kind: predicate
-            operator: in
-            statement: Early-stage companies from pre-seed through Series B may apply.
-            value:
-              type: string-set
-              values:
-                - pre-seed
-                - seed
-                - Series A
-                - Series B
+            kind: manual
+            statement: Early-stage companies, pre-seed through Series B.
+            reason: not-machine-evaluable
           - criterion_id: cri_02
             kind: manual
-            reason: vendor-discretion
-            statement: Applicant should be building in healthcare, clinical workflows, or adjacent life sciences.
+            reason: not-machine-evaluable
+            statement: Applicant must be building AI for critical industries.
           - criterion_id: cri_03
             kind: manual
-            reason: vendor-discretion
-            statement: Applicant should have a clear product thesis, a working prototype or MVP, and a use case heading toward a commercial product.
+            reason: not-machine-evaluable
+            statement: Applicant must have a clear product thesis, a working prototype or MVP, and a path to commercialization.
     roles:
       terms_authority_entity_id: ent_01kzc0pc43p0pmth3w9nzxbbn7
       access_operator_entity_id: ent_01kzc0pc43p0pmth3w9nzxbbn7
     access:
       availability: public
       method: form
-      url: https://www.corti.ai/startups
+      url: https://corti.ai/startups
+      instructions: Open the Corti for Startups application form and describe your company, use case and plans for using the platform.
     source_ids:
       - src_6aa1946fed974ccf46129bdb6fabb3e5c538a4b924eb8935598eb7c27ba829a8
