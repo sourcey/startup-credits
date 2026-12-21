@@ -47,25 +47,29 @@ offers:
             kind: exact
             basis_points: 9000
       consideration:
-        kind: unknown
-        description: The discounted Core or Superpowers plan fee is due in full after approval and plan selection.
+        kind: variable
+        description: Core costs $120 per month and Superpowers costs $300 per month for 12 months. Once approved, startups pay the full discounted amount when they select a plan. Standard pricing applies afterward.
     eligibility:
       rule:
         kind: all
         rules:
+          - criterion_id: cri_03
+            kind: manual
+            statement: The startup must be a SaaS platform embedding the Beefree SDK to enable its users to design content.
+            reason: not-machine-evaluable
           - criterion_id: cri_01
             fact: company.age_months
             kind: predicate
             operator: lt
-            statement: Startup must have been founded less than 3 years ago.
+            statement: The startup was founded less than 3 years ago.
             value:
               type: number
               value: 36
-          - criterion_id: cri_02
+          - kind: predicate
+            criterion_id: cri_02
+            statement: The startup has raised under $5M in total funding.
             fact: company.funding_raised_usd
-            kind: predicate
             operator: lt
-            statement: Startup must have raised under $5 million in total funding.
             value:
               type: number
               value: 5000000
