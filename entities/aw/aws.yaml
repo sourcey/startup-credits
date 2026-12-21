@@ -70,10 +70,18 @@ offers:
             value:
               type: number
               value: 120
-            statement: Company was founded within the last 10 years.
+            statement: The startup must have been founded in the past 10 years.
           - kind: manual
             criterion_id: portfolio_access
-            statement: Applicants must be pre-Series B, have an AWS account on a Paid Tier Plan and an Org ID from an AWS Activate Provider, and either be new to Activate credits or request more credits than they previously received.
+            statement: The startup must be affiliated with an AWS Activate Provider and have its Org ID, a functioning company website and an AWS account on a Paid Tier Plan.
+            reason: external-verification
+          - kind: manual
+            criterion_id: funding_stage
+            statement: The startup must be pre-Series B. If it has raised funding, the most recent round must be within the past 12 months.
+            reason: external-verification
+          - kind: manual
+            criterion_id: prior_credits
+            statement: Applicants must be new to AWS Activate credits or request more than the value they previously received.
             reason: external-verification
     roles:
       terms_authority_entity_id: ent_01kyh8fpe10b164tj935t8k5zb
