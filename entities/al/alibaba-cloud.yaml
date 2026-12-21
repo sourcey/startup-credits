@@ -10,11 +10,72 @@ entity:
       valid_from: 2026-08-01T13:50:00.000Z
   category: hosting-infra
 profile:
+  summary: Alibaba Cloud provides cloud infrastructure and AI services including Model Studio.
   description: Alibaba Cloud provides an integrated suite of scalable, secure and reliable cloud products and services.
   links:
     site: https://alibabacloud.com
 sources:
   - source_id: src_69309b819e80f182ea81c33481746fa4d46cce19b0ae039b212d0b17a2690d02
     url: https://www.alibabacloud.com/
-programs: []
-offers: []
+  - source_id: src_9815e8ce2d3dfdfb2b9c0cb6a994b3de2ad9828ecd11f59da00b3036699d049d
+    url: https://www.alibabacloud.com/en/startup/ai
+  - source_id: src_875ece4b0a64c6a8ee30d800441f4d0c6371641f72de84417e10c06d146c4e0d
+    url: https://www.alibabacloud.com/startup/terms-and-conditions
+programs:
+  - program_id: prg_01mac6d8ddr9rvw9p90zmegarr
+    program_slug: alibaba-cloud-startup-program
+    program_slug_aliases: []
+    title: Alibaba Cloud AI Catalyst Program
+    summary: The AI Catalyst Program offers cloud credits, Model Studio tokens and technical guidance.
+    source_ids:
+      - src_9815e8ce2d3dfdfb2b9c0cb6a994b3de2ad9828ecd11f59da00b3036699d049d
+      - src_875ece4b0a64c6a8ee30d800441f4d0c6371641f72de84417e10c06d146c4e0d
+offers:
+  - offer_id: off_01mac6d8ddg72esna3qask8b5d
+    program_id: prg_01mac6d8ddr9rvw9p90zmegarr
+    offer_slug: ai-catalyst-cloud-credits
+    offer_slug_aliases: []
+    title: Up to $120,000 in Alibaba Cloud credits
+    summary: The AI Catalyst Program offers up to $120,000 in cloud credits and up to two billion free Model Studio tokens, plus technical support.
+    lifecycle:
+      status: active
+      effective_from: 2026-08-01T00:00:00Z
+      effective_until: 2027-03-31T23:59:59Z
+    economics:
+      benefits:
+        - benefit_id: cloud_credits
+          kind: credit
+          description: Up to $120,000 in cloud credits for the recipient’s own use. Credits cannot be transferred to customers or applied to domain purchases, CDN, Alibaba Cloud Academy, Marketplace or prepaid products and services. Validity varies by credit amount. The account manager can provide details.
+          value:
+            kind: up-to
+            amount:
+              currency: USD
+              minor_units: 12000000
+        - benefit_id: tokens
+          kind: other
+          description: Up to two billion free Model Studio tokens.
+        - benefit_id: support
+          kind: other
+          description: Proof-of-concept coupons and individual office hours with AI experts.
+      consideration:
+        kind: variable
+        description: Participants grant Alibaba Cloud a nonexclusive, worldwide, royalty-free license to use their supplied company information, brand assets and other materials in directories, presentations and other promotional resources.
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: program_requirements
+        statement: Applicants must be unlisted companies founded within ten years, with an accessible website, AI at the core of their primary product or solution and a proposal for using Alibaba Cloud and its AI tools. A valid Alibaba Cloud account and program registration are required. Accounts under resellers or distributors are ineligible. Alibaba Cloud decides eligibility and the amount awarded.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01kyyts97sh2v27g7w2234k40n
+      access_operator_entity_id: ent_01kyyts97sh2v27g7w2234k40n
+    access:
+      availability: public
+      method: form
+      url: https://www.alibabacloud.com/en/startup/ai
+      instructions: Complete the online AI Catalyst Program application on the program page using a valid Alibaba Cloud account. Alibaba Cloud may request additional information by email.
+    source_ids:
+      - src_9815e8ce2d3dfdfb2b9c0cb6a994b3de2ad9828ecd11f59da00b3036699d049d
+      - src_875ece4b0a64c6a8ee30d800441f4d0c6371641f72de84417e10c06d146c4e0d
+    terms_url: https://www.alibabacloud.com/startup/terms-and-conditions
+authority_intent: community
