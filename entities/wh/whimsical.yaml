@@ -28,20 +28,22 @@ programs:
 offers:
   - offer_id: off_01kyy6rm1172yh0y38pfvg5n0t
     program_id: prg_01kyy6rm117jea467a1whsbhvf
-    offer_slug: whimsical-startup-program-revenue-under-1m
-    offer_slug_aliases: []
-    title: Whimsical Startup Program (Revenue under $1M)
-    summary: Eligible startups backed by a Whimsical partner with under $1M in revenue receive 6 months of Whimsical Pro for free.
+    offer_slug: whimsical-pro-for-startups
+    offer_slug_aliases:
+      - whimsical-startup-program-revenue-under-1m
+    title: Whimsical Startup Program
+    summary: Early-stage startups backed by a Whimsical partner can get three to six months of Whimsical Pro free if they are new to Whimsical and have fewer than 50 employees.
     lifecycle:
       status: active
       effective_from: 2026-08-01T07:46:37.843Z
     economics:
       benefits:
         - benefit_id: ben_01
-          description: 6 months of Whimsical Pro for free
+          description: 3-6 months of Whimsical Pro for free
           duration:
-            kind: exact
-            value: P6M
+            kind: range
+            minimum: P3M
+            maximum: P6M
           kind: free-service
           service: Whimsical Pro
       consideration:
@@ -54,7 +56,7 @@ offers:
             fact: company.partner_memberships
             kind: predicate
             operator: contains
-            statement: Startup is backed by a Whimsical partner
+            statement: Early-stage startup backed by a Whimsical partner
             value:
               type: string
               value: whimsical_partner
@@ -74,20 +76,13 @@ offers:
             value:
               type: number
               value: 50
-          - criterion_id: cri_04
-            fact: company.annual_revenue_usd
-            kind: predicate
-            operator: lt
-            statement: Revenue under $1M
-            value:
-              type: number
-              value: 1000000
     roles:
       terms_authority_entity_id: ent_01kyy6rm11yjpn8mjszdjk8q8w
       access_operator_entity_id: ent_01kyy6rm11yjpn8mjszdjk8q8w
     access:
-      availability: membership
+      availability: referral
       method: form
-      url: https://whimsical.com/startups
+      url: https://whimsicalpowers.typeform.com/startup
+      instructions: Use the Apply form on the Whimsical for Startups page. Applicants must be backed by a Whimsical partner.
     source_ids:
       - src_78464d3ae9df230bf2d7992272072a79cfe3fc5dfeda7050c90ef5cbbcb4324b
