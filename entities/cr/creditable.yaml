@@ -1,0 +1,69 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01mac6maeap0ebzn1b0v0h4mzr
+  slug: creditable
+  slug_aliases: []
+  name: Creditable
+  domains:
+    - value: creditable.vc
+      role: primary
+      valid_from: 2026-12-21T11:43:44.072Z
+  category: other
+profile:
+  summary: Creditable supports founders and builders through a proposed equity partnership.
+  description: Creditable provides builder support, an AI plan and access to a private network.
+  links:
+    site: https://creditable.vc
+sources:
+  - source_id: src_b63e791d53505087546b734e7074df85dbde5b1a2f6829e4e2918499ba765461
+    url: https://creditable.vc/
+  - source_id: src_2724e0879f0e21f9d2e485f0dcbc3092ab9d8c1833a85225ded28940d6e69369
+    url: https://creditable.vc/apply
+programs:
+  - program_id: prg_01mac6maeaqbtmvxmxjhye1s0e
+    program_slug: creditable-startup-program
+    program_slug_aliases: []
+    title: Creditable Builder Program
+    summary: Creditable offers selected builders support under a separate agreement proposing 7% equity.
+    source_ids:
+      - src_b63e791d53505087546b734e7074df85dbde5b1a2f6829e4e2918499ba765461
+      - src_2724e0879f0e21f9d2e485f0dcbc3092ab9d8c1833a85225ded28940d6e69369
+offers:
+  - offer_id: off_01mac6maeafa13f134w12q13md
+    program_id: prg_01mac6maeaqbtmvxmxjhye1s0e
+    offer_slug: builder-partnership
+    offer_slug_aliases: []
+    title: Funded $200 monthly AI plan under a proposed 7% equity agreement
+    summary: Selected builders can get a funded $200 monthly AI plan and a private network under an equity agreement. Applying is free and creates no commitment.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T11:43:44.072Z
+    economics:
+      benefits:
+        - benefit_id: ai_plan
+          kind: other
+          description: Creditable funds a $200 monthly Pro Max AI plan for accepted builders under their agreement.
+        - benefit_id: network
+          kind: other
+          description: Accepted builders can access a private builder network.
+      consideration:
+        kind: variable
+        description: Creditable proposes 7% equity in businesses created through the partnership. A separate agreement sets the covered businesses, duration and equity terms. Applying creates no commitment.
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: program_requirements
+        statement: Applicants can apply from anywhere with an idea, prototype or existing business. Creditable selects participants and discusses the partnership terms with them.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac6maeap0ebzn1b0v0h4mzr
+      access_operator_entity_id: ent_01mac6maeap0ebzn1b0v0h4mzr
+    access:
+      availability: public
+      method: form
+      url: https://creditable.vc/apply
+      instructions: Submit contact details and a project summary through the founder application. A deck is optional.
+    source_ids:
+      - src_b63e791d53505087546b734e7074df85dbde5b1a2f6829e4e2918499ba765461
+      - src_2724e0879f0e21f9d2e485f0dcbc3092ab9d8c1833a85225ded28940d6e69369
+authority_intent: community
