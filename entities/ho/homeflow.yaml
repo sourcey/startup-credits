@@ -59,7 +59,7 @@ offers:
       rule:
         kind: manual
         criterion_id: program_requirements
-        statement: Homeflow offers these terms to new estate agencies starting their business.
+        statement: The offer is for startup estate agencies.
         reason: not-machine-evaluable
     roles:
       terms_authority_entity_id: ent_01mac6d1gywd0gg70s70pcy8b3
