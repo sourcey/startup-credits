@@ -52,10 +52,20 @@ offers:
         kind: none
     eligibility:
       rule:
-        criterion_id: cri_01
-        kind: manual
-        reason: vendor-discretion
-        statement: Oracle selects participants at its sole discretion. Applicants must be legally registered technology companies developing digital products/platforms for scalable OCI use, intending eligible OCI workloads, and applying via the official form. Public entities and applicants with regulatory, financial-crime, sanctions, or reputational risks are not eligible. Existing OCI customers need an Oracle-accepted substantial growth business case. Only for business entities in Oracle-designated countries.
+        kind: all
+        rules:
+          - criterion_id: cri_01
+            kind: manual
+            reason: vendor-discretion
+            statement: Oracle selects businesses in eligible countries and territories at its discretion. Applicants must be registered technology companies developing digital products or platforms that can scale on OCI, with plans to deploy eligible workloads there. Existing OCI customers need Oracle to accept a substantial case for growth.
+          - criterion_id: cri_02
+            kind: manual
+            reason: external-verification
+            statement: Apply through the official form or another process Oracle approves. Give complete, accurate details about the company, founders, product, market and infrastructure needs. The person applying must have authority to accept the terms for the company.
+          - criterion_id: cri_03
+            kind: manual
+            reason: vendor-discretion
+            statement: Public entities and applicants posing regulatory, financial crime, sanctions or reputational risks are ineligible. Oracle may exclude applicants who owe it money or have previously defaulted. Additional conditions may apply by country, industry, product or offering.
     roles:
       terms_authority_entity_id: ent_01m8ejbxvpj7mctxm18fmzmdpa
       access_operator_entity_id: ent_01m8ejbxvpj7mctxm18fmzmdpa
