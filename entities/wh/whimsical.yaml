@@ -28,9 +28,8 @@ programs:
 offers:
   - offer_id: off_01kyy6rm1172yh0y38pfvg5n0t
     program_id: prg_01kyy6rm117jea467a1whsbhvf
-    offer_slug: whimsical-pro-for-startups
-    offer_slug_aliases:
-      - whimsical-startup-program-revenue-under-1m
+    offer_slug: whimsical-startup-program-revenue-under-1m
+    offer_slug_aliases: []
     title: Whimsical Startup Program
     summary: Early-stage startups backed by a Whimsical partner can get three to six months of Whimsical Pro free if they are new to Whimsical and have fewer than 50 employees.
     lifecycle:
