@@ -1,0 +1,70 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01mac6f0atc5rsz0p1fz1310e0
+  slug: hookdeck
+  slug_aliases: []
+  name: Hookdeck
+  domains:
+    - value: hookdeck.com
+      role: primary
+      valid_from: 2026-12-21T11:40:49.855Z
+  category: apis-integration
+profile:
+  summary: Hookdeck provides webhook infrastructure for applications and agents.
+  description: Hookdeck helps teams receive, send and manage webhooks.
+  links:
+    site: https://hookdeck.com
+sources:
+  - source_id: src_698a52555a8da65dbc4d182fd82618e787ac72ab4872a23e79e8741578684e40
+    url: https://hookdeck.com/pricing
+  - source_id: src_e10b7a2a6edcea9030d8971eb129c4dc182e78f0a04ccbe0bb69fa2d121f45c7
+    url: https://hookdeck.com/contact
+  - source_id: src_e08445e9d8776b402ce234c0e40f6fae46d236ac3ec1fb6ef0f74dbe23b6b036
+    url: https://hookdeck.com/
+programs:
+  - program_id: prg_01mac6f0atq5mf9dvamw8zhcz4
+    program_slug: hookdeck-startup-program
+    program_slug_aliases: []
+    title: Hookdeck startup discount
+    summary: Hookdeck offers a discount on the Growth plan to eligible startups.
+    source_ids:
+      - src_698a52555a8da65dbc4d182fd82618e787ac72ab4872a23e79e8741578684e40
+      - src_e10b7a2a6edcea9030d8971eb129c4dc182e78f0a04ccbe0bb69fa2d121f45c7
+      - src_e08445e9d8776b402ce234c0e40f6fae46d236ac3ec1fb6ef0f74dbe23b6b036
+offers:
+  - offer_id: off_01mac6f0atfxk1gxkdyk3d8yrz
+    program_id: prg_01mac6f0atq5mf9dvamw8zhcz4
+    offer_slug: growth-startup-discount
+    offer_slug_aliases: []
+    title: Growth plan discount for startups
+    summary: Eligible startups can ask Hookdeck about a discount on the Growth plan.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T11:40:49.855Z
+    economics:
+      benefits:
+        - benefit_id: growth_discount
+          kind: other
+          description: A discount on the Growth plan. Contact Hookdeck for the amount and terms.
+      consideration:
+        kind: variable
+        description: Startups pay the discounted price for the Growth plan.
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: program_requirements
+        statement: Hookdeck offers the discount to eligible startups. Contact the team for eligibility details.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac6f0atc5rsz0p1fz1310e0
+      access_operator_entity_id: ent_01mac6f0atc5rsz0p1fz1310e0
+    access:
+      availability: public
+      method: form
+      url: https://hookdeck.com/contact
+      instructions: Ask about the Growth plan startup discount using Hookdeck’s contact form.
+    source_ids:
+      - src_698a52555a8da65dbc4d182fd82618e787ac72ab4872a23e79e8741578684e40
+      - src_e10b7a2a6edcea9030d8971eb129c4dc182e78f0a04ccbe0bb69fa2d121f45c7
+      - src_e08445e9d8776b402ce234c0e40f6fae46d236ac3ec1fb6ef0f74dbe23b6b036
+authority_intent: community
