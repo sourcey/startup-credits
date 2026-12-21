@@ -79,9 +79,9 @@ offers:
       terms_authority_entity_id: ent_01kyy6rm11yjpn8mjszdjk8q8w
       access_operator_entity_id: ent_01kyy6rm11yjpn8mjszdjk8q8w
     access:
-      availability: referral
+      availability: public
       method: form
       url: https://whimsicalpowers.typeform.com/startup
-      instructions: Use the Apply form on the Whimsical for Startups page. Applicants must be backed by a Whimsical partner.
+      instructions: Submit the startup application form. Whimsical reviews each application and enables Pro for approved workspaces.
     source_ids:
       - src_78464d3ae9df230bf2d7992272072a79cfe3fc5dfeda7050c90ef5cbbcb4324b
