@@ -1,0 +1,74 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01mac0w8fj83rdvpzcqmchfpep
+  slug: keenable
+  slug_aliases: []
+  name: Keenable
+  domains:
+    - value: keenable.ai
+      role: primary
+      valid_from: 2026-12-21T10:03:12.754Z
+  category: ai-ml
+profile:
+  summary: Keenable provides web search and retrieval tools for AI applications.
+  description: Keenable offers search, page fetching and monitoring tools for developers building AI products.
+  links:
+    site: https://keenable.ai
+sources:
+  - source_id: src_f56a1d43a19773562ecf828b698dc7dae1a24f9cddc49d9941db0bd1c393736c
+    url: https://keenable.ai/startups
+programs:
+  - program_id: prg_01mac0w8fj7w5bs50sp0b2qg6x
+    program_slug: keenable-ai-startups
+    program_slug_aliases: []
+    title: Keenable AI Startups program
+    summary: Keenable offers product credits, onboarding and launch support to AI startups.
+    source_ids:
+      - src_f56a1d43a19773562ecf828b698dc7dae1a24f9cddc49d9941db0bd1c393736c
+offers:
+  - offer_id: off_01mac0w8fjxmqt0vxdqae9bnna
+    program_id: prg_01mac0w8fj7w5bs50sp0b2qg6x
+    offer_slug: keenable-startup-credits
+    offer_slug_aliases: []
+    title: $5,000 in Keenable startup credits
+    summary: Approved startups receive $5,000 in credits across Keenable products for six months, plus onboarding and help promoting their launch.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T10:03:12.754Z
+    economics:
+      benefits:
+        - benefit_id: startup_credits
+          description: $5,000 in credits across all Keenable products with continuous daily spend for six months.
+          kind: credit
+          duration:
+            kind: exact
+            value: P6M
+          value:
+            kind: exact
+            amount:
+              currency: USD
+              minor_units: 500000
+        - benefit_id: onboarding
+          kind: free-service
+          service: Onboarding
+          description: Access to a shared Slack channel and a call with a Keenable engineer.
+        - benefit_id: launch_support
+          kind: other
+          description: Help promoting the startup's launch.
+      consideration:
+        kind: none
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: applicant_groups
+        statement: Keenable invites applications from startups backed by Accel and Conviction, AI teams building ambitious products with less than $50 million in funding, and friends and partners of Keenable.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac0w8fj83rdvpzcqmchfpep
+      access_operator_entity_id: ent_01mac0w8fj83rdvpzcqmchfpep
+    access:
+      availability: public
+      method: form
+      url: https://keenable.ai/startups
+    source_ids:
+      - src_f56a1d43a19773562ecf828b698dc7dae1a24f9cddc49d9941db0bd1c393736c
