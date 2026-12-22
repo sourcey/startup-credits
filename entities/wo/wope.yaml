@@ -10,8 +10,8 @@ entity:
       valid_from: 2026-10-23T03:45:00.000Z
   category: marketing
 profile:
-  summary: Wope is an AI-powered SEO research and marketing analytics platform for keyword tracking, backlink analysis, and competitor research.
-  description: Wope provides AI-driven SEO tools including keyword research and rank tracking, 360-degree competitor analysis, backlink profile analysis, AI content optimization, and site audits.
+  summary: Wope is a workspace that joins Google Search Console data to AI.
+  description: Wope is a workspace that keeps every row of Google Search Console data and uses AI to provide insights, rank what to fix first, and offer tools for Claude, ChatGPT and Cursor.
   links:
     site: https://wope.com/
 sources:
