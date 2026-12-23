@@ -8,6 +8,7 @@ entity:
   domains:
     - value: smsboosting.com
       role: primary
+      valid_from: 2026-12-23T00:00:00.000Z
   category: communication
 profile:
   summary: SMSBoosting is an international SMS API for transactional messages, OTP verification and notifications across 220+ countries, with REST and MCP/AI-agent integration.
@@ -26,6 +27,7 @@ offers:
     summary: Sign up for a free trial with 50 trial credits, no credit card required, valid for 30 days, for API testing and workflow validation.
     lifecycle:
       status: active
+      effective_from: 2026-12-23T00:00:00.000Z
     economics:
       benefits:
         - benefit_id: ben_01
@@ -41,9 +43,11 @@ offers:
         value: true
     roles:
       terms_authority_entity_id: ent_01m9ey3yd1mw14fs6fkdfs76j4
+      access_operator_entity_id: ent_01m9ey3yd1mw14fs6fkdfs76j4
     access:
       availability: public
-      method: link
+      method: form
       url: https://login.smsboosting.com/
+      instructions: Sign up on the SMSBoosting registration form to receive 50 trial credits; no credit card required, valid for 30 days.
     source_ids:
       - src_b56588d0f7d881ddf980c1a5cfad102127af14e5b0787d2367cd8325430f69bc
