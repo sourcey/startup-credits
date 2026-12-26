@@ -10,11 +10,62 @@ entity:
       valid_from: 2026-08-01T13:50:00.000Z
   category: no-code
 profile:
-  description: 500,000+ brands use Airtable to enable real-time collaboration, automate repetitive tasks & manual work, and streamline business processes in minutes. Join them.
+  description: Airtable provides an app building platform for teams to manage shared data and workflows.
+  summary: Airtable helps teams build applications and automate workflows.
   links:
     site: https://airtable.com
 sources:
   - source_id: src_78242d8f3ebfd297f184895df2c4cb1f76fe53ad45f507c83d9cda105e3df0ac
     url: https://www.airtable.com/
-programs: []
-offers: []
+  - source_id: src_ba3f3571ad110deb5917697b7a051ac09be786d9d6244f79be9c167a5f05ba1c
+    url: https://www.airtable.com/startups
+programs:
+  - program_id: prg_01m8c489z7b1n138294tsnpffb
+    program_slug: airtable-for-startups
+    program_slug_aliases: []
+    title: Airtable for Startups
+    summary: Startups can apply for $500 in Airtable credit, startup content and educational resources.
+    source_ids:
+      - src_ba3f3571ad110deb5917697b7a051ac09be786d9d6244f79be9c167a5f05ba1c
+offers:
+  - offer_id: off_01m8c489z71etksg41ex8s3zfh
+    program_id: prg_01m8c489z7b1n138294tsnpffb
+    offer_slug: startups-credits
+    offer_slug_aliases: []
+    title: Airtable for Startups credits
+    summary: Approved startups receive $500 in credit for the workspace they plan to upgrade, plus startup content and educational materials.
+    lifecycle:
+      status: active
+      effective_from: 2026-11-26T14:30:49.000Z
+    economics:
+      consideration:
+        kind: none
+      benefits:
+        - benefit_id: ben_01
+          description: USD 500 in Airtable credit, applied to the applicant's workspace.
+          kind: credit
+          value:
+            amount:
+              currency: USD
+              minor_units: 50000
+            kind: exact
+        - benefit_id: ben_02
+          description: Exclusive startup content and educational materials.
+          kind: other
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: cri_01
+        statement: Startups need an Airtable account before applying. Airtable reviews each application.
+        reason: vendor-discretion
+    roles:
+      terms_authority_entity_id: ent_01kyyts97sxvjdbwprq8swyxw5
+      access_operator_entity_id: ent_01kyyts97sxvjdbwprq8swyxw5
+    access:
+      availability: public
+      method: form
+      url: https://www.airtable.com/startups
+      instructions: Use your Airtable account email and the ID of the workspace you plan to upgrade. Provide the requested contact, LinkedIn and company details. Review may take three to five days.
+    source_ids:
+      - src_ba3f3571ad110deb5917697b7a051ac09be786d9d6244f79be9c167a5f05ba1c
+authority_intent: community
