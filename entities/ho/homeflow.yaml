@@ -1,0 +1,74 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01mac6d1gywd0gg70s70pcy8b3
+  slug: homeflow
+  slug_aliases: []
+  name: Homeflow
+  domains:
+    - value: homeflow.co.uk
+      role: primary
+      valid_from: 2026-12-21T11:39:45.565Z
+  category: crm-sales
+profile:
+  summary: Homeflow provides websites, valuation tools and lead management software for estate agencies.
+  description: Homeflow builds estate agency websites and tools for collecting and managing leads.
+  links:
+    site: https://www.homeflow.co.uk
+sources:
+  - source_id: src_0f25d7b0126a072df0a598b9d40781962530aa6d4ab3f6de4d168730dc8c7faa
+    url: https://www.homeflow.co.uk/startup-estate-agencies
+programs:
+  - program_id: prg_01mac6d1gyk627f8hjkpbxmavx
+    program_slug: homeflow-startup-program
+    program_slug_aliases: []
+    title: Homeflow startup agency offer
+    summary: Homeflow discounts website and software fees for new estate agencies.
+    source_ids:
+      - src_0f25d7b0126a072df0a598b9d40781962530aa6d4ab3f6de4d168730dc8c7faa
+offers:
+  - offer_id: off_01mac6d1gyz7xm7ks265ahf8ae
+    program_id: prg_01mac6d1gyk627f8hjkpbxmavx
+    offer_slug: startup-agency-discount
+    offer_slug_aliases: []
+    title: 50% off Homeflow monthly fees for 12 months
+    summary: New estate agencies get half-price monthly fees for a year, a choice of template offers, free valuation tools and lead management software.
+    lifecycle:
+      status: active
+      effective_from: 2026-12-21T11:39:45.565Z
+    economics:
+      benefits:
+        - benefit_id: subscription_discount
+          kind: discount
+          description: Homeflow reduces monthly fees by 50% for 12 months.
+          percentage:
+            kind: exact
+            basis_points: 5000
+          duration:
+            kind: exact
+            value: P1Y
+        - benefit_id: template_choice
+          kind: other
+          description: Choose a free template or a 50% reduction on the template website build fee.
+        - benefit_id: tools
+          kind: other
+          description: Homeflow includes its online valuation tool and lead management software for free.
+      consideration:
+        kind: variable
+        description: The agency pays the discounted monthly fees and any applicable template build fee. There is no obligation to continue after 12 months.
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: program_requirements
+        statement: The offer is for startup estate agencies.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01mac6d1gywd0gg70s70pcy8b3
+      access_operator_entity_id: ent_01mac6d1gywd0gg70s70pcy8b3
+    access:
+      availability: public
+      method: form
+      url: https://www.homeflow.co.uk/startup-estate-agencies
+      instructions: Use the startup offer enquiry form on Homeflow’s page for new estate agencies.
+    source_ids:
+      - src_0f25d7b0126a072df0a598b9d40781962530aa6d4ab3f6de4d168730dc8c7faa
+authority_intent: community
